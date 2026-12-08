@@ -1,0 +1,28 @@
+# DocAnswer's evaluation gate on pull requests (task 11).
+#
+# GitHub runs only the copy at the repository root (.github/workflows/docanswer-eval-gate.yml);
+# AxReview reads only this copy. Keep the two identical.
+# No key and no model name in this file: the key is the GEMINI_API_KEY secret, the models are the
+# repository variables CHAT_MODEL, SMALL_MODEL and JUDGE_MODEL (your mentor adds them if you lack
+# admin rights). SMALL_MODEL is the router's second route; LOCAL_ENABLED is "0" (no Ollama on a runner).
+name: docanswer-eval-gate
+
+on:
+  # TODO(task 11): pull_request with a paths filter for docanswer/**.
+  workflow_dispatch:
+
+jobs:
+  eval-gate:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        # TODO(task 11): this task's docanswer/ path from the repository root
+        # (`git rev-parse --show-prefix` inside docanswer/ prints it).
+        working-directory: docanswer
+    # TODO(task 11): env: GEMINI_API_KEY from secrets, CHAT_MODEL, SMALL_MODEL and JUDGE_MODEL from
+    # vars, LOCAL_ENABLED "0", DEEPEVAL_TELEMETRY_OPT_OUT.
+    steps:
+      # TODO(task 11): actions/checkout and astral-sh/setup-uv (versions in the kit's VERSIONS.md,
+      # python-version "3.12"), then uv sync and uv run python eval_gate.py.
+      - name: TODO(task 11) replace this step with the real ones
+        run: echo "Write the steps of task 11" && exit 1

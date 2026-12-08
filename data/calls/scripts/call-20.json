@@ -1,0 +1,152 @@
+{
+ "call_id": "call-20",
+ "title": "Money taken but no order created",
+ "category": "payment",
+ "urgency": "high",
+ "noise": false,
+ "traps": [
+  "an amount and a day count spoken aloud",
+  "the money is held, not taken (careful summaries say so)"
+ ],
+ "turns": [
+  {
+   "n": 1,
+   "speaker": "agent",
+   "text": "Thanks for calling customer support, this is Morgan."
+  },
+  {
+   "n": 2,
+   "speaker": "caller",
+   "text": "Hi. I tried to buy a bluetooth speaker an hour ago. The payment page froze, and then it said the payment failed. But 1,799 rupees has gone from my account."
+  },
+  {
+   "n": 3,
+   "speaker": "agent",
+   "text": "I'm sorry, that's stressful. Let me check. Did you get an order number at all?"
+  },
+  {
+   "n": 4,
+   "speaker": "caller",
+   "text": "No. No email, nothing in my account either."
+  },
+  {
+   "n": 5,
+   "speaker": "agent",
+   "text": "Okay. Could you give me the last four digits of the card you used?"
+  },
+  {
+   "n": 6,
+   "speaker": "caller",
+   "text": "3307.",
+   "say": "Three three zero seven."
+  },
+  {
+   "n": 7,
+   "speaker": "agent",
+   "text": "Thank you. I can see a payment attempt for 1,799 rupees from a card ending 3307, at 11:40 this morning. It failed on our side, so no order was made. Your bank has put a hold on the money, but we haven't actually taken it.",
+   "pause_before": 2.5
+  },
+  {
+   "n": 8,
+   "speaker": "caller",
+   "text": "It's gone from my balance, though."
+  },
+  {
+   "n": 9,
+   "speaker": "agent",
+   "text": "Yes. A hold looks the same as a payment on most banking apps. Holds for failed payments are released by the bank automatically, usually within seven days."
+  },
+  {
+   "n": 10,
+   "speaker": "caller",
+   "text": "Seven days? Can't you just send it back?"
+  },
+  {
+   "n": 11,
+   "speaker": "agent",
+   "text": "I'm afraid we can't, because we never received it. The bank is holding it, not us. What I can do is email you a letter confirming the payment failed and no order was made. Your bank can release a hold faster when they see that."
+  },
+  {
+   "n": 12,
+   "speaker": "caller",
+   "text": "Okay, that would help. I'll call my bank with it today."
+  },
+  {
+   "n": 13,
+   "speaker": "agent",
+   "text": "That's the best way. And if you still want the speaker, you'll need to order it again. The price is the same, and it's still in stock."
+  },
+  {
+   "n": 14,
+   "speaker": "caller",
+   "text": "But won't I be charged twice then?"
+  },
+  {
+   "n": 15,
+   "speaker": "agent",
+   "text": "No. The hold isn't a payment, so it will simply disappear. You'll only pay for the new order."
+  },
+  {
+   "n": 16,
+   "speaker": "caller",
+   "text": "Okay. I'll wait for the letter first, then order again tonight."
+  },
+  {
+   "n": 17,
+   "speaker": "agent",
+   "text": "That's a good idea. And if the 1,799 rupees isn't back by the 3rd of December, please email us a screenshot of your bank statement, and we'll contact the payment company ourselves."
+  },
+  {
+   "n": 18,
+   "speaker": "caller",
+   "text": "The 3rd. Okay, I'll keep an eye on it."
+  },
+  {
+   "n": 19,
+   "speaker": "agent",
+   "text": "You'll have the letter in your email within an hour."
+  },
+  {
+   "n": 20,
+   "speaker": "caller",
+   "text": "And this won't happen again with the same card, will it?"
+  },
+  {
+   "n": 21,
+   "speaker": "agent",
+   "text": "It shouldn't. The failure was on our side, a short outage at the payment step this morning. It's working again now. If you'd like to be safe, wait until this afternoon to order."
+  },
+  {
+   "n": 22,
+   "speaker": "caller",
+   "text": "I'll do it tonight. So just to be clear, the money hasn't actually been taken, it's only on hold?"
+  },
+  {
+   "n": 23,
+   "speaker": "agent",
+   "text": "That's right. It's on hold at your bank, and it will come back to your balance."
+  },
+  {
+   "n": 24,
+   "speaker": "caller",
+   "text": "Okay. Thanks, Morgan."
+  },
+  {
+   "n": 25,
+   "speaker": "agent",
+   "text": "You're welcome. Sorry again."
+  }
+ ],
+ "actions": [
+  {
+   "text": "Email the caller a letter confirming the payment failed and no order was created",
+   "owner": "agent",
+   "turn": 11
+  },
+  {
+   "text": "If the 1,799 rupees is not back by the 3rd of December, email a screenshot of the bank statement",
+   "owner": "caller",
+   "turn": 17
+  }
+ ]
+}

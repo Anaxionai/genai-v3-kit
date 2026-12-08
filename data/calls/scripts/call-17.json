@@ -1,0 +1,152 @@
+{
+ "call_id": "call-17",
+ "title": "A refund for a cancelled order is 12 days late",
+ "category": "refund",
+ "urgency": "high",
+ "noise": false,
+ "traps": [
+  "an upset caller",
+  "day counts and amounts spoken aloud",
+  "a promised call-back within 24 hours"
+ ],
+ "turns": [
+  {
+   "n": 1,
+   "speaker": "agent",
+   "text": "Customer support, this is Robin speaking."
+  },
+  {
+   "n": 2,
+   "speaker": "caller",
+   "text": "Hi Robin. I cancelled an order 12 days ago, and I still haven't had my refund. I've called once already and nothing has happened."
+  },
+  {
+   "n": 3,
+   "speaker": "agent",
+   "text": "I'm really sorry. That's longer than it should be. Can I have the order number?"
+  },
+  {
+   "n": 4,
+   "speaker": "caller",
+   "text": "It's 66093. It was a bookshelf and a desk lamp, 5,200 rupees."
+  },
+  {
+   "n": 5,
+   "speaker": "agent",
+   "text": "Thank you. Let me look at the whole history."
+  },
+  {
+   "n": 6,
+   "speaker": "agent",
+   "text": "Okay, I can see you cancelled it on the 14th, and I can see your call on the 20th. The refund was approved, but it seems to have got stuck at the payment step. It never left us.",
+   "pause_before": 2.6
+  },
+  {
+   "n": 7,
+   "speaker": "caller",
+   "text": "So it's been sitting there for 12 days? I need that money. My rent is due on the 1st."
+  },
+  {
+   "n": 8,
+   "speaker": "agent",
+   "text": "I understand, and I'm sorry. That shouldn't have happened. I'm going to escalate it to our payments team as urgent right now, with a note that it's already been chased once."
+  },
+  {
+   "n": 9,
+   "speaker": "caller",
+   "text": "Will that actually make a difference this time?"
+  },
+  {
+   "n": 10,
+   "speaker": "agent",
+   "text": "Yes. Urgent cases are handled the same day. And I'll call you back myself within 24 hours, with the bank reference for the refund, so you know it has left us."
+  },
+  {
+   "n": 11,
+   "speaker": "caller",
+   "text": "You'll call me? Not an email?"
+  },
+  {
+   "n": 12,
+   "speaker": "agent",
+   "text": "I'll call you, and you'll also get an email with the reference. If you miss my call, I'll leave a message."
+  },
+  {
+   "n": 13,
+   "speaker": "caller",
+   "text": "Okay. And how long after that will it be in my account?"
+  },
+  {
+   "n": 14,
+   "speaker": "agent",
+   "text": "Once it leaves us, it's usually one to three working days for this kind of refund. So with luck you'll have it before the 1st, but I can't promise what your bank will do."
+  },
+  {
+   "n": 15,
+   "speaker": "caller",
+   "text": "That's tight."
+  },
+  {
+   "n": 16,
+   "speaker": "agent",
+   "text": "I know. If it helps, when I call you tomorrow, I'll have the reference, and your bank can tell you the exact day it lands."
+  },
+  {
+   "n": 17,
+   "speaker": "caller",
+   "text": "Fine. I just want it sorted. And why did nobody tell me last time that it was stuck?"
+  },
+  {
+   "n": 18,
+   "speaker": "agent",
+   "text": "You're right to ask. The person you spoke to on the 20th was told it had been sent, because the system showed it as approved. It's only when I opened the payment step that I could see it hadn't gone. I'm sorry, that's on us."
+  },
+  {
+   "n": 19,
+   "speaker": "caller",
+   "text": "Well, at least someone has found it now."
+  },
+  {
+   "n": 20,
+   "speaker": "agent",
+   "text": "Yes. And I've added a note to your account, so anyone you speak to will see the whole story."
+  },
+  {
+   "n": 21,
+   "speaker": "caller",
+   "text": "Okay."
+  },
+  {
+   "n": 22,
+   "speaker": "agent",
+   "text": "Of course. Just to confirm, the full amount is 5,200 rupees, for order 66093, back to the card you paid with."
+  },
+  {
+   "n": 23,
+   "speaker": "caller",
+   "text": "Yes."
+  },
+  {
+   "n": 24,
+   "speaker": "agent",
+   "text": "Thank you for your patience. I'll speak to you within 24 hours."
+  },
+  {
+   "n": 25,
+   "speaker": "caller",
+   "text": "Okay. Thanks, Robin."
+  }
+ ],
+ "actions": [
+  {
+   "text": "Escalate the stuck refund of 5,200 rupees for order 66093 to the payments team as urgent",
+   "owner": "agent",
+   "turn": 8
+  },
+  {
+   "text": "Call the caller back within 24 hours with the bank reference for the refund",
+   "owner": "agent",
+   "turn": 10
+  }
+ ]
+}

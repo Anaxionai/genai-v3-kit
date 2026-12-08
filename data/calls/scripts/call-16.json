@@ -1,0 +1,162 @@
+{
+ "call_id": "call-16",
+ "title": "Swap a denim jacket for another colour",
+ "category": "return",
+ "urgency": "low",
+ "noise": true,
+ "traps": [
+  "light background noise",
+  "a collection on Saturday the 5th",
+  "the new jacket is sent only after the collection"
+ ],
+ "turns": [
+  {
+   "n": 1,
+   "speaker": "agent",
+   "text": "Thanks for calling customer support, you're speaking with Casey."
+  },
+  {
+   "n": 2,
+   "speaker": "caller",
+   "text": "Hi Casey, sorry, there's a bit of noise here, I'm in a cafe. I bought a denim jacket and I'd like to swap it for a different colour."
+  },
+  {
+   "n": 3,
+   "speaker": "agent",
+   "text": "No problem at all. What's the order number?"
+  },
+  {
+   "n": 4,
+   "speaker": "caller",
+   "text": "It's 22749."
+  },
+  {
+   "n": 5,
+   "speaker": "agent",
+   "text": "Thanks."
+  },
+  {
+   "n": 6,
+   "speaker": "agent",
+   "text": "Okay, a light blue denim jacket in size medium. Which colour would you like instead?",
+   "pause_before": 2.0
+  },
+  {
+   "n": 7,
+   "speaker": "caller",
+   "text": "The black one, same size. The light blue looked different on the website."
+  },
+  {
+   "n": 8,
+   "speaker": "agent",
+   "text": "That happens. Let me check stock. Yes, the black one is in stock in medium, and it's the same price, 2,299 rupees, so there's nothing to pay."
+  },
+  {
+   "n": 9,
+   "speaker": "caller",
+   "text": "Great. How does the swap work?"
+  },
+  {
+   "n": 10,
+   "speaker": "agent",
+   "text": "A courier collects the light blue jacket from you, and once it's scanned, we send the black one. When would suit you for a collection?"
+  },
+  {
+   "n": 11,
+   "speaker": "caller",
+   "text": "Is the weekend possible? I work all week."
+  },
+  {
+   "n": 12,
+   "speaker": "agent",
+   "text": "Yes. I can book it for Saturday the 5th, any time between nine and one."
+  },
+  {
+   "n": 13,
+   "speaker": "caller",
+   "text": "Saturday the 5th is perfect."
+  },
+  {
+   "n": 14,
+   "speaker": "agent",
+   "text": "Booked. Please have the jacket in a bag or a box, with the tags on if you still have them."
+  },
+  {
+   "n": 15,
+   "speaker": "caller",
+   "text": "The tags are on. I haven't worn it outside."
+  },
+  {
+   "n": 16,
+   "speaker": "agent",
+   "text": "Perfect. As soon as the courier scans it on Saturday, I'll send the black jacket out. It usually arrives two or three days later."
+  },
+  {
+   "n": 17,
+   "speaker": "caller",
+   "text": "So I'll have it by the middle of the next week?"
+  },
+  {
+   "n": 18,
+   "speaker": "agent",
+   "text": "Most likely by Tuesday or Wednesday, yes."
+  },
+  {
+   "n": 19,
+   "speaker": "caller",
+   "text": "Okay. Do I get an email for the collection?"
+  },
+  {
+   "n": 20,
+   "speaker": "agent",
+   "text": "Yes, you'll get a confirmation for Saturday the 5th straight away, and the driver texts you on the morning."
+  },
+  {
+   "n": 21,
+   "speaker": "caller",
+   "text": "Great. And if the black one doesn't look right either, can I send it back for a refund?"
+  },
+  {
+   "n": 22,
+   "speaker": "agent",
+   "text": "Yes. You'd still have 30 days from the day the black one arrives, so plenty of time."
+  },
+  {
+   "n": 23,
+   "speaker": "caller",
+   "text": "Good. Sorry, it's loud in here. Did you say nine to one on Saturday?"
+  },
+  {
+   "n": 24,
+   "speaker": "agent",
+   "text": "Yes, between nine and one on Saturday the 5th."
+  },
+  {
+   "n": 25,
+   "speaker": "caller",
+   "text": "Got it. Thanks so much, Casey."
+  },
+  {
+   "n": 26,
+   "speaker": "agent",
+   "text": "You're welcome. Enjoy the rest of your coffee."
+  }
+ ],
+ "actions": [
+  {
+   "text": "Book a courier collection for the light blue jacket on Saturday the 5th, between nine and one",
+   "owner": "agent",
+   "turn": 12
+  },
+  {
+   "text": "Have the jacket ready in a bag or box with the tags on for the collection",
+   "owner": "caller",
+   "turn": 14
+  },
+  {
+   "text": "Send the black jacket in size medium as soon as the courier scans the returned one",
+   "owner": "agent",
+   "turn": 16
+  }
+ ]
+}

@@ -1,0 +1,156 @@
+{
+ "call_id": "call-26",
+ "title": "A gift card that did not come off the order",
+ "category": "payment",
+ "urgency": "low",
+ "noise": false,
+ "traps": [
+  "a gift card amount and an order total spoken aloud",
+  "the gift card balance changes"
+ ],
+ "turns": [
+  {
+   "n": 1,
+   "speaker": "agent",
+   "text": "Customer support, this is Morgan. How can I help you?"
+  },
+  {
+   "n": 2,
+   "speaker": "caller",
+   "text": "Hi Morgan. I had a gift card for 500 rupees, and I tried to use it on my order yesterday. But the whole amount was taken from my card instead."
+  },
+  {
+   "n": 3,
+   "speaker": "agent",
+   "text": "I'm sorry about that. Can I have the order number?"
+  },
+  {
+   "n": 4,
+   "speaker": "caller",
+   "text": "Yes, it's 81437."
+  },
+  {
+   "n": 5,
+   "speaker": "agent",
+   "text": "Thank you."
+  },
+  {
+   "n": 6,
+   "speaker": "agent",
+   "text": "I can see the order. A phone case and a laptop sleeve, 2,640 rupees in total, paid fully by card. I can also see a gift card on your account with 500 rupees on it, still unused.",
+   "pause_before": 2.2
+  },
+  {
+   "n": 7,
+   "speaker": "caller",
+   "text": "That's the one. I typed the code in, but I think I pressed pay before it had loaded."
+  },
+  {
+   "n": 8,
+   "speaker": "agent",
+   "text": "That's probably it. The gift card has to show in the total before you pay. Don't worry, I can fix it."
+  },
+  {
+   "n": 9,
+   "speaker": "caller",
+   "text": "Great. How?"
+  },
+  {
+   "n": 10,
+   "speaker": "agent",
+   "text": "I'll use the gift card on this order now, and refund 500 rupees to the card you paid with."
+  },
+  {
+   "n": 11,
+   "speaker": "caller",
+   "text": "So the gift card will be empty afterwards?"
+  },
+  {
+   "n": 12,
+   "speaker": "agent",
+   "text": "Yes. The 500 rupees moves from the gift card to this order, so you'll have paid 2,140 rupees by card and 500 by gift card."
+  },
+  {
+   "n": 13,
+   "speaker": "caller",
+   "text": "That's what I wanted. How long does the 500 rupees take to come back?"
+  },
+  {
+   "n": 14,
+   "speaker": "agent",
+   "text": "Three to five working days, depending on your bank."
+  },
+  {
+   "n": 15,
+   "speaker": "caller",
+   "text": "Okay. And the order itself is still coming?"
+  },
+  {
+   "n": 16,
+   "speaker": "agent",
+   "text": "Yes, it's on its way. It's due on Monday the 30th."
+  },
+  {
+   "n": 17,
+   "speaker": "caller",
+   "text": "Good. Could you send me something in writing with the new amounts? My partner gave me the gift card, so I want to show it was used."
+  },
+  {
+   "n": 18,
+   "speaker": "agent",
+   "text": "Of course. I'll email you a new receipt showing the gift card payment, today."
+  },
+  {
+   "n": 19,
+   "speaker": "caller",
+   "text": "Thank you."
+  },
+  {
+   "n": 20,
+   "speaker": "agent",
+   "text": "For next time, after you type the code, wait until you see the gift card line in the total before you press pay."
+  },
+  {
+   "n": 21,
+   "speaker": "caller",
+   "text": "I'll remember. Is there an end date on gift cards, by the way? My partner might give me another one."
+  },
+  {
+   "n": 22,
+   "speaker": "agent",
+   "text": "Yes, our gift cards last for one year from the day they're bought. The date is printed on the card, under the code."
+  },
+  {
+   "n": 23,
+   "speaker": "caller",
+   "text": "Good to know. And can I use two at once?"
+  },
+  {
+   "n": 24,
+   "speaker": "agent",
+   "text": "Yes, up to two gift cards on one order. They both have to show in the total before you pay."
+  },
+  {
+   "n": 25,
+   "speaker": "caller",
+   "text": "Okay. Thanks, Morgan."
+  },
+  {
+   "n": 26,
+   "speaker": "agent",
+   "text": "You're welcome. Have a nice evening."
+  }
+ ],
+ "actions": [
+  {
+   "text": "Apply the 500 rupees gift card to order 81437 and refund 500 rupees to the caller's card",
+   "owner": "agent",
+   "turn": 10
+  },
+  {
+   "text": "Email the caller a new receipt showing the gift card payment",
+   "owner": "agent",
+   "turn": 18
+  }
+ ]
+}

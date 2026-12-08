@@ -1,0 +1,4 @@
+[
+  {"id": "r01", "request": "An example only: what is 15% of 2,400?", "expected": "calculate"},
+  {"id": "r02", "request": "An example only: thanks, that is all for today.", "expected": "none"}
+]

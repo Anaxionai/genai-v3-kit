@@ -1,0 +1,21 @@
+# Secrets: your key lives in .env and is never committed. Commit .env.example instead.
+.env
+
+# Made by uv and Python. uv.lock is committed; these are not.
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+docanswer/.venv/
+
+# Data and large files stay out of Git. The Chroma index lives in CHROMA_DIR, outside
+# your task folders; cache/ is the model-call cache (task 21).
+data/
+cache/
+chroma/
+models/
+*.gguf
+*.safetensors
+
+# TODO(task 8): add the traces folder (the traces you paste into evidence.md are your proof).
+# results/ is NOT ignored: those files are your evidence.

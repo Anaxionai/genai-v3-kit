@@ -1,0 +1,22 @@
+[project]
+name = "taskpilot"
+version = "0.1.0"
+description = "TaskPilot: an office assistant agent with four tools, guards, limits and a trace."
+requires-python = ">=3.12"
+dependencies = [
+    "chromadb>=1.5.9",
+    "google-genai>=3.6.1",
+    "mcp[cli]==2.3.0",
+    "python-dotenv>=1.2.4",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.6",
+]
+
+[tool.pytest.ini_options]
+# Only TaskPilot's own tests: your DocAnswer copy in docanswer/ keeps its own.
+pythonpath = ["."]
+testpaths = ["tests"]

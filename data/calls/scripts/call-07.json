@@ -1,0 +1,163 @@
+{
+ "call_id": "call-07",
+ "title": "A faulty coffee grinder needed by Friday the 4th",
+ "category": "damaged_or_wrong",
+ "urgency": "high",
+ "noise": false,
+ "traps": [
+  "mid-call date correction (the 4th, not the 14th)",
+  "5-digit order number",
+  "several actions",
+  "amounts spoken aloud"
+ ],
+ "turns": [
+  {
+   "n": 1,
+   "speaker": "agent",
+   "text": "Thanks for calling customer support, you're speaking with Riley."
+  },
+  {
+   "n": 2,
+   "speaker": "caller",
+   "text": "Hi Riley. I bought a coffee grinder from you and it stopped working after two days. It just makes a clicking sound now and the blades don't turn."
+  },
+  {
+   "n": 3,
+   "speaker": "agent",
+   "text": "I'm sorry to hear that. That shouldn't happen. Could I have the order number, please?"
+  },
+  {
+   "n": 4,
+   "speaker": "caller",
+   "text": "Yes, it's 47291."
+  },
+  {
+   "n": 5,
+   "speaker": "agent",
+   "text": "Thank you. I've got it here. The coffee grinder, 2,850 rupees, delivered on the 24th. Is that the one?"
+  },
+  {
+   "n": 6,
+   "speaker": "caller",
+   "text": "That's the one. The thing is, it's a present. My sister's birthday is coming up and I really need a working one before then."
+  },
+  {
+   "n": 7,
+   "speaker": "agent",
+   "text": "Of course. When do you need it by?"
+  },
+  {
+   "n": 8,
+   "speaker": "caller",
+   "text": "I need it by the 14th. No, sorry, the 4th. The 4th, not the 14th. Friday the 4th. The party is on Saturday."
+  },
+  {
+   "n": 9,
+   "speaker": "agent",
+   "text": "Okay, so Friday the 4th of December. Let me check what we can do."
+  },
+  {
+   "n": 10,
+   "speaker": "agent",
+   "text": "Right. We have the same grinder in stock. If I send it today by express delivery, it will reach you on Friday the 4th. The express delivery is free because the first one was faulty.",
+   "pause_before": 2.6
+  },
+  {
+   "n": 11,
+   "speaker": "caller",
+   "text": "Friday the 4th, and it definitely won't be later?"
+  },
+  {
+   "n": 12,
+   "speaker": "agent",
+   "text": "Express deliveries are given a fixed day, so it's booked for Friday the 4th. If anything changes, the courier will message you the day before."
+  },
+  {
+   "n": 13,
+   "speaker": "caller",
+   "text": "Okay, good. What do I do with the broken one?"
+  },
+  {
+   "n": 14,
+   "speaker": "agent",
+   "text": "The courier will collect it when they bring the new one, on the same Friday. Please have it ready in its box, with the lid and the cable."
+  },
+  {
+   "n": 15,
+   "speaker": "caller",
+   "text": "I think I threw the box away. Is that a problem?"
+  },
+  {
+   "n": 16,
+   "speaker": "agent",
+   "text": "Not at all. Any box or a padded bag is fine. Just make sure the lid and the cable are with it."
+  },
+  {
+   "n": 17,
+   "speaker": "caller",
+   "text": "Okay, I can do that."
+  },
+  {
+   "n": 18,
+   "speaker": "agent",
+   "text": "I'll also email you a returns label with the collection details, today. The courier will scan it at your door."
+  },
+  {
+   "n": 19,
+   "speaker": "caller",
+   "text": "Great. Do I need to print it?"
+  },
+  {
+   "n": 20,
+   "speaker": "agent",
+   "text": "No, they can scan it on your phone."
+  },
+  {
+   "n": 21,
+   "speaker": "caller",
+   "text": "Perfect. And just so I'm clear, I'm not paying anything for the new one?"
+  },
+  {
+   "n": 22,
+   "speaker": "agent",
+   "text": "Nothing at all. It's a free replacement, and the express delivery is free too."
+  },
+  {
+   "n": 23,
+   "speaker": "caller",
+   "text": "Thank you so much, Riley. That's a relief."
+  },
+  {
+   "n": 24,
+   "speaker": "agent",
+   "text": "You're welcome. So, to sum up: a new grinder arrives by express on Friday the 4th, the courier collects the faulty one at the same time, and the returns label comes by email today."
+  },
+  {
+   "n": 25,
+   "speaker": "caller",
+   "text": "That's it. Thanks again."
+  },
+  {
+   "n": 26,
+   "speaker": "agent",
+   "text": "Enjoy the party."
+  }
+ ],
+ "actions": [
+  {
+   "text": "Send a replacement grinder today by free express delivery, to arrive on Friday the 4th",
+   "owner": "agent",
+   "turn": 10
+  },
+  {
+   "text": "Have the faulty grinder ready in a box with the lid and cable for the courier on Friday the 4th",
+   "owner": "caller",
+   "turn": 14
+  },
+  {
+   "text": "Email the caller a returns label with the collection details today",
+   "owner": "agent",
+   "turn": 18
+  }
+ ]
+}

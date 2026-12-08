@@ -1,0 +1,17 @@
+# Secrets: your key lives in .env and is never committed. Commit .env.example instead.
+.env
+
+# Made by uv and Python. uv.lock is committed; these are not.
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Data and large files stay out of Git: make the tickets again with the kit's generator.
+data/
+cache/
+chroma/
+models/
+*.gguf
+*.safetensors
+
+# results/ is NOT ignored: those files are your evidence.

@@ -1,0 +1,12 @@
+# Never commit these (PRODUCTS.md, taught in P1 task 6).
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+data/
+cache/
+chroma/
+models/
+*.gguf
+*.safetensors

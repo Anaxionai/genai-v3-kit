@@ -1,0 +1,27 @@
+[project]
+name = "datadesk"
+version = "0.1.0"
+description = "DataDesk: answers questions about the shop's database in plain English, safely."
+requires-python = ">=3.12"
+dependencies = [
+    "google-genai==3.6.1",
+    "matplotlib==3.11.2",
+    "mcp[cli]==2.3.0",
+    "psycopg[binary]==3.3.9",
+    "pydantic==2.14.4",
+    "sqlglot==30.35.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest==9.2.0",
+    "ruff==0.17.6",
+]
+
+[tool.pytest.ini_options]
+# Lets the tests in tests/ import load_shop.py, t2sql.py and the rest from this folder.
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 110

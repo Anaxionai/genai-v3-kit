@@ -1,0 +1,150 @@
+{
+ "call_id": "call-15",
+ "title": "Questions about a new electric kettle and a missing warranty card",
+ "category": "product_question",
+ "urgency": "low",
+ "noise": false,
+ "traps": [
+  "an action that is only implied (the agent never says what they will send)"
+ ],
+ "turns": [
+  {
+   "n": 1,
+   "speaker": "agent",
+   "text": "Customer support, this is Sam. How can I help?"
+  },
+  {
+   "n": 2,
+   "speaker": "caller",
+   "text": "Hi Sam. I bought an electric kettle from you last week, and I've got a few questions about it."
+  },
+  {
+   "n": 3,
+   "speaker": "agent",
+   "text": "Sure, go ahead."
+  },
+  {
+   "n": 4,
+   "speaker": "caller",
+   "text": "First, the box says 1.7 litres, but the line inside only goes up to 1.5. Is something wrong with it?"
+  },
+  {
+   "n": 5,
+   "speaker": "agent",
+   "text": "No, that's normal for that model. The full capacity is 1.7 litres, but the maximum line is set at 1.5 so it doesn't boil over. You should fill it to the line."
+  },
+  {
+   "n": 6,
+   "speaker": "caller",
+   "text": "Oh, okay. Second, there's white stuff at the bottom already. Is that a problem?"
+  },
+  {
+   "n": 7,
+   "speaker": "agent",
+   "text": "That's limescale from the water. It's harmless, but it makes the kettle slower over time. You can clean it with half water and half white vinegar, boil it once, leave it for an hour, then rinse it a few times."
+  },
+  {
+   "n": 8,
+   "speaker": "caller",
+   "text": "Half and half, boil, leave it an hour. Got it."
+  },
+  {
+   "n": 9,
+   "speaker": "agent",
+   "text": "If you do that about once a month, it'll stay clean."
+  },
+  {
+   "n": 10,
+   "speaker": "caller",
+   "text": "Great. And last thing. The warranty card wasn't in the box. My last kettle broke after a year and a bit, so I want to keep the warranty somewhere safe."
+  },
+  {
+   "n": 11,
+   "speaker": "agent",
+   "text": "That's sensible. The kettle has a two-year warranty, and your order is the proof of purchase, so you're covered either way."
+  },
+  {
+   "n": 12,
+   "speaker": "caller",
+   "text": "That's good. But I'd still like the card, just to have it."
+  },
+  {
+   "n": 13,
+   "speaker": "agent",
+   "text": "Of course. Is the email address on your account still the one you use?"
+  },
+  {
+   "n": 14,
+   "speaker": "caller",
+   "text": "Yes, it is."
+  },
+  {
+   "n": 15,
+   "speaker": "agent",
+   "text": "Lovely. Leave that with me."
+  },
+  {
+   "n": 16,
+   "speaker": "caller",
+   "text": "Thanks. Oh, and can it go in the dishwasher? The lid, I mean."
+  },
+  {
+   "n": 17,
+   "speaker": "agent",
+   "text": "No, the kettle and the lid shouldn't go in the dishwasher. Just wipe the outside with a damp cloth."
+  },
+  {
+   "n": 18,
+   "speaker": "caller",
+   "text": "Okay. And is it alright to leave water in it overnight?"
+  },
+  {
+   "n": 19,
+   "speaker": "agent",
+   "text": "It's better to empty it. Water left standing makes limescale build up faster, and fresh water tastes better anyway."
+  },
+  {
+   "n": 20,
+   "speaker": "caller",
+   "text": "Makes sense. One more thing. It switched itself off once before the water boiled. Is that a fault?"
+  },
+  {
+   "n": 21,
+   "speaker": "agent",
+   "text": "Was it nearly empty at the time?"
+  },
+  {
+   "n": 22,
+   "speaker": "caller",
+   "text": "Yes, there was only a little water in it."
+  },
+  {
+   "n": 23,
+   "speaker": "agent",
+   "text": "Then that's the safety switch. If there's less than the minimum, about a quarter of a litre, it turns off to protect itself. If it happens with a full kettle, call us back and we'll look at it under the warranty."
+  },
+  {
+   "n": 24,
+   "speaker": "caller",
+   "text": "Okay. That's all my questions."
+  },
+  {
+   "n": 25,
+   "speaker": "agent",
+   "text": "Great. Enjoy the kettle."
+  },
+  {
+   "n": 26,
+   "speaker": "caller",
+   "text": "Thank you, Sam. Bye."
+  }
+ ],
+ "actions": [
+  {
+   "text": "Email the caller a copy of the kettle's warranty card",
+   "owner": "agent",
+   "turn": 15,
+   "implied": true
+  }
+ ]
+}

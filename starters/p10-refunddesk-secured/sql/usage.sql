@@ -1,0 +1,3 @@
+-- Token use per customer per day (task 12). setup_db.py runs every file in sql/.
+-- TODO(task 12): CREATE TABLE IF NOT EXISTS usage (customer_id, day, tokens, requests) with the
+-- primary key (customer_id, day), so add_usage can upsert with ON CONFLICT.

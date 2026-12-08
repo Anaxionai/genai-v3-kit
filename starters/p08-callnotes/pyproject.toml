@@ -1,0 +1,27 @@
+[project]
+name = "callnotes"
+version = "0.1.0"
+description = "CallNotes: transcribe support calls on the laptop, summarise them with checked action items, read them aloud."
+requires-python = ">=3.12"
+dependencies = [
+    "faster-whisper==1.2.1",
+    "av==18.1.1",
+    "jiwer==4.0.0",
+    "python-dotenv==1.2.4",
+    "google-genai==3.6.1",
+    "pydantic==2.14.4",
+]
+
+[dependency-groups]
+dev = [
+    "pytest==9.2.0",
+    "ruff==0.17.6",
+]
+
+[tool.pytest.ini_options]
+# The tests import transcribe.py, summarise.py and the rest from this folder.
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 110

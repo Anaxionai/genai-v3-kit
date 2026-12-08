@@ -1,0 +1,10 @@
+# The kit cloud-run.md part 2 list, word for word: **/.env and **/.venv/ also keep a .env (your key) or a .venv/ in any subfolder out of the image.
+**/.env
+**/.venv/
+data/
+chroma/
+cache/
+results/
+.git/
+__pycache__/
+.pytest_cache/

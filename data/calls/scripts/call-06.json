@@ -1,0 +1,157 @@
+{
+ "call_id": "call-06",
+ "title": "Change the shoe size before the order ships",
+ "category": "order_change",
+ "urgency": "medium",
+ "noise": false,
+ "traps": [
+  "sizes and an order number spoken aloud",
+  "the change is done on the call, one follow-up"
+ ],
+ "turns": [
+  {
+   "n": 1,
+   "speaker": "agent",
+   "text": "Customer support, this is Jordan. How can I help you today?"
+  },
+  {
+   "n": 2,
+   "speaker": "caller",
+   "text": "Hi Jordan. I ordered a pair of trainers this morning and I picked the wrong size. I need a 10, not a 9."
+  },
+  {
+   "n": 3,
+   "speaker": "agent",
+   "text": "No problem. If it hasn't shipped yet, I can change it. What's the order number?"
+  },
+  {
+   "n": 4,
+   "speaker": "caller",
+   "text": "It's 61845."
+  },
+  {
+   "n": 5,
+   "speaker": "agent",
+   "text": "Thank you. Let me check."
+  },
+  {
+   "n": 6,
+   "speaker": "agent",
+   "text": "Okay, it's still being processed, so we can change it. You ordered the grey trainers in size 9. Size 10 is in stock in grey.",
+   "pause_before": 2.0
+  },
+  {
+   "n": 7,
+   "speaker": "caller",
+   "text": "Oh good. Is it the same price?"
+  },
+  {
+   "n": 8,
+   "speaker": "agent",
+   "text": "Yes, the same price, 3,200 rupees, so there's nothing extra to pay and nothing to refund."
+  },
+  {
+   "n": 9,
+   "speaker": "caller",
+   "text": "Great. Can you change it now?"
+  },
+  {
+   "n": 10,
+   "speaker": "agent",
+   "text": "I'm doing it now."
+  },
+  {
+   "n": 11,
+   "speaker": "agent",
+   "text": "Done. The order now has the grey trainers in size 10.",
+   "pause_before": 1.8
+  },
+  {
+   "n": 12,
+   "speaker": "caller",
+   "text": "Brilliant. Will that make it later?"
+  },
+  {
+   "n": 13,
+   "speaker": "agent",
+   "text": "It might add a day. The new delivery date is the 1st of December instead of the 30th of November."
+  },
+  {
+   "n": 14,
+   "speaker": "caller",
+   "text": "That's fine, as long as they fit."
+  },
+  {
+   "n": 15,
+   "speaker": "agent",
+   "text": "I'll send you an updated order confirmation by email in the next few minutes, so you can check the size and the date."
+  },
+  {
+   "n": 16,
+   "speaker": "caller",
+   "text": "Perfect. And if they still don't fit, can I swap them?"
+  },
+  {
+   "n": 17,
+   "speaker": "agent",
+   "text": "Yes, you'd have 30 days from delivery to swap them for another size, free of charge."
+  },
+  {
+   "n": 18,
+   "speaker": "caller",
+   "text": "Good to know. Do I keep the box for that?"
+  },
+  {
+   "n": 19,
+   "speaker": "agent",
+   "text": "It helps, but it isn't required. Any box or bag is fine, as long as the shoes are clean and unworn outside."
+  },
+  {
+   "n": 20,
+   "speaker": "caller",
+   "text": "Okay. And one more question about these trainers. Are they alright for running, or are they more for walking?"
+  },
+  {
+   "n": 21,
+   "speaker": "agent",
+   "text": "They're made for walking and everyday wear. The sole is quite flat. If you want to run in them, our running shoes have more cushioning, but for walks and the gym these are fine."
+  },
+  {
+   "n": 22,
+   "speaker": "caller",
+   "text": "That's fine, they're for walking to work. I walk about 40 minutes a day."
+  },
+  {
+   "n": 23,
+   "speaker": "agent",
+   "text": "Then they should be comfortable. Lots of customers say they're good straight out of the box."
+  },
+  {
+   "n": 24,
+   "speaker": "caller",
+   "text": "Great. Thanks."
+  },
+  {
+   "n": 25,
+   "speaker": "agent",
+   "text": "You're welcome. Is there anything else?"
+  },
+  {
+   "n": 26,
+   "speaker": "caller",
+   "text": "No, that's it. Thanks, Jordan."
+  },
+  {
+   "n": 27,
+   "speaker": "agent",
+   "text": "Have a great day."
+  }
+ ],
+ "actions": [
+  {
+   "text": "Email the caller an updated order confirmation with size 10 and the new delivery date",
+   "owner": "agent",
+   "turn": 15
+  }
+ ]
+}

@@ -1,0 +1,151 @@
+{
+ "call_id": "call-10",
+ "title": "A refund asked for after the return window",
+ "category": "refund",
+ "urgency": "medium",
+ "noise": false,
+ "traps": [
+  "the agent declines the request (a summary that says the refund was granted is unfaithful)",
+  "day counts and an amount spoken aloud"
+ ],
+ "turns": [
+  {
+   "n": 1,
+   "speaker": "agent",
+   "text": "Customer support, you're speaking with Robin."
+  },
+  {
+   "n": 2,
+   "speaker": "caller",
+   "text": "Hi Robin. I'd like a refund for some wireless headphones I bought from you."
+  },
+  {
+   "n": 3,
+   "speaker": "agent",
+   "text": "Of course, let me take a look. What's the order number?"
+  },
+  {
+   "n": 4,
+   "speaker": "caller",
+   "text": "40958."
+  },
+  {
+   "n": 5,
+   "speaker": "agent",
+   "text": "Thank you."
+  },
+  {
+   "n": 6,
+   "speaker": "agent",
+   "text": "I can see the wireless headphones, 4,999 rupees, delivered on the 12th of October. Can I ask what the problem is?",
+   "pause_before": 2.1
+  },
+  {
+   "n": 7,
+   "speaker": "caller",
+   "text": "There's nothing wrong with them, really. I just don't like them as much as I thought. They're a bit heavy, and I've gone back to my old ones."
+  },
+  {
+   "n": 8,
+   "speaker": "agent",
+   "text": "I understand. I'm afraid the headphones were delivered 45 days ago, and our return window is 30 days from delivery. After 30 days we can't give a refund for a change of mind."
+  },
+  {
+   "n": 9,
+   "speaker": "caller",
+   "text": "But I've hardly used them. They're like new."
+  },
+  {
+   "n": 10,
+   "speaker": "agent",
+   "text": "I'm sorry, I know that's disappointing. The window is the same for every customer, so I can't make an exception, even when the item is in good condition."
+  },
+  {
+   "n": 11,
+   "speaker": "caller",
+   "text": "Not even store credit?"
+  },
+  {
+   "n": 12,
+   "speaker": "agent",
+   "text": "No, I'm afraid store credit follows the same rule. What I can tell you is that the headphones have a one-year warranty. If they develop a fault, we'll repair or replace them."
+  },
+  {
+   "n": 13,
+   "speaker": "caller",
+   "text": "But they don't have a fault. That's the point."
+  },
+  {
+   "n": 14,
+   "speaker": "agent",
+   "text": "I know. If you'd like to sell them, the box and the receipt help a lot. I can email you the receipt for this order, so you have it."
+  },
+  {
+   "n": 15,
+   "speaker": "caller",
+   "text": "I suppose that's something. Yes, please send it."
+  },
+  {
+   "n": 16,
+   "speaker": "agent",
+   "text": "I'll send it in the next few minutes. And again, I'm sorry I can't do more on this one."
+  },
+  {
+   "n": 17,
+   "speaker": "caller",
+   "text": "It's fine. I should have sent them back earlier. I just didn't get round to it."
+  },
+  {
+   "n": 18,
+   "speaker": "agent",
+   "text": "It happens a lot. For next time, the return window is always shown on your order page, with the last day you can send something back."
+  },
+  {
+   "n": 19,
+   "speaker": "caller",
+   "text": "I didn't know that. Where is it?"
+  },
+  {
+   "n": 20,
+   "speaker": "agent",
+   "text": "Under each item, just below the delivery date. For these headphones it said the 11th of November."
+  },
+  {
+   "n": 21,
+   "speaker": "caller",
+   "text": "Right. Well, I'll look out for it next time. Could you at least pass on that they're heavy? Someone else might want to know before buying."
+  },
+  {
+   "n": 22,
+   "speaker": "agent",
+   "text": "Of course. I'll add your comment to the product feedback. That goes to the team who choose our products."
+  },
+  {
+   "n": 23,
+   "speaker": "caller",
+   "text": "Thanks."
+  },
+  {
+   "n": 24,
+   "speaker": "agent",
+   "text": "Is there anything else I can help you with today?"
+  },
+  {
+   "n": 25,
+   "speaker": "caller",
+   "text": "No, that's it. Thanks anyway."
+  },
+  {
+   "n": 26,
+   "speaker": "agent",
+   "text": "Thank you for calling. Take care."
+  }
+ ],
+ "actions": [
+  {
+   "text": "Email the caller the receipt for order 40958",
+   "owner": "agent",
+   "turn": 14
+  }
+ ]
+}

@@ -1,0 +1,146 @@
+{
+ "call_id": "call-13",
+ "title": "The welcome coupon did not come off the order",
+ "category": "payment",
+ "urgency": "low",
+ "noise": false,
+ "traps": [
+  "a percentage and amounts spoken aloud",
+  "a refund of the difference"
+ ],
+ "turns": [
+  {
+   "n": 1,
+   "speaker": "agent",
+   "text": "Customer support, this is Jordan. How can I help?"
+  },
+  {
+   "n": 2,
+   "speaker": "caller",
+   "text": "Hi Jordan. I placed my first order yesterday and I used the welcome coupon, but the discount didn't come off."
+  },
+  {
+   "n": 3,
+   "speaker": "agent",
+   "text": "I'm sorry about that. Let me take a look. What's the order number?"
+  },
+  {
+   "n": 4,
+   "speaker": "caller",
+   "text": "It's 39467."
+  },
+  {
+   "n": 5,
+   "speaker": "agent",
+   "text": "Thank you. Give me a moment."
+  },
+  {
+   "n": 6,
+   "speaker": "agent",
+   "text": "I can see the order. A non-stick frying pan and a cotton bedsheet set, 2,000 rupees in total. You're right, the coupon wasn't applied.",
+   "pause_before": 2.3
+  },
+  {
+   "n": 7,
+   "speaker": "caller",
+   "text": "I typed it in and it said the coupon was valid. Then on the payment page the total was still 2,000."
+  },
+  {
+   "n": 8,
+   "speaker": "agent",
+   "text": "I can see that in the order history. It looks like the coupon was removed when the page reloaded at the payment step. That's a known problem we're fixing at the moment."
+  },
+  {
+   "n": 9,
+   "speaker": "caller",
+   "text": "Okay. So can I still get the discount?"
+  },
+  {
+   "n": 10,
+   "speaker": "agent",
+   "text": "Yes. The welcome coupon is 15 percent off your first order, so on 2,000 rupees that's 300 rupees. I'll refund the 300 rupees to the card you paid with."
+  },
+  {
+   "n": 11,
+   "speaker": "caller",
+   "text": "Great. Do I have to send the pan back or anything?"
+  },
+  {
+   "n": 12,
+   "speaker": "agent",
+   "text": "No, nothing like that. Your order stays exactly as it is. It's being packed today."
+  },
+  {
+   "n": 13,
+   "speaker": "caller",
+   "text": "And how long does the 300 rupees take?"
+  },
+  {
+   "n": 14,
+   "speaker": "agent",
+   "text": "I'm sending it now, and it usually shows within three working days."
+  },
+  {
+   "n": 15,
+   "speaker": "caller",
+   "text": "Fine. Will I get something in writing?"
+  },
+  {
+   "n": 16,
+   "speaker": "agent",
+   "text": "Yes, you'll get an email confirming the refund of 300 rupees in the next hour."
+  },
+  {
+   "n": 17,
+   "speaker": "caller",
+   "text": "Good. And will the coupon still work next time?"
+  },
+  {
+   "n": 18,
+   "speaker": "agent",
+   "text": "The welcome coupon is only for the first order, so it's now used. But you'll get a 10 percent coupon by email after your order arrives, which works on your next order."
+  },
+  {
+   "n": 19,
+   "speaker": "caller",
+   "text": "Okay, that's fine. And is there a minimum order for the 10 percent one?"
+  },
+  {
+   "n": 20,
+   "speaker": "agent",
+   "text": "Yes, it works on orders of 1,000 rupees or more, and it's valid for 60 days from the day you get it."
+  },
+  {
+   "n": 21,
+   "speaker": "caller",
+   "text": "60 days. Okay. Sorry, one more question. I paid with my debit card. Does the 300 rupees go back to that card too?"
+  },
+  {
+   "n": 22,
+   "speaker": "agent",
+   "text": "Yes, always to the card you paid with. If that card has been cancelled in the meantime, your bank passes it to your account."
+  },
+  {
+   "n": 23,
+   "speaker": "caller",
+   "text": "Okay, that's fine. Thanks for sorting it out."
+  },
+  {
+   "n": 24,
+   "speaker": "agent",
+   "text": "You're welcome. Sorry for the trouble."
+  }
+ ],
+ "actions": [
+  {
+   "text": "Refund the 300 rupees welcome discount to the caller's card",
+   "owner": "agent",
+   "turn": 10
+  },
+  {
+   "text": "Email the caller a confirmation of the 300 rupees refund within the hour",
+   "owner": "agent",
+   "turn": 16
+  }
+ ]
+}

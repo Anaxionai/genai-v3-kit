@@ -1,0 +1,19 @@
+# Secrets: your key lives in .env and is never committed. Commit .env.example instead.
+.env
+
+# Made by uv and Python. uv.lock is committed; these are not.
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+
+# Audio, data and models stay on your laptop. The calls live in CALLS_DIR, outside this folder;
+# data/speech/ holds the WAV files speak.py makes.
+data/
+cache/
+chroma/
+models/
+*.gguf
+*.safetensors
+
+# transcripts/, transcripts_fast/ and results/ ARE committed: they are text and your evidence.

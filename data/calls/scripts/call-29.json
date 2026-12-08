@@ -1,0 +1,162 @@
+{
+ "call_id": "call-29",
+ "title": "Change a kettle to white and wait for stock",
+ "category": "order_change",
+ "urgency": "low",
+ "noise": false,
+ "traps": [
+  "two dates (in stock on the 15th, delivery on the 17th)",
+  "a conditional action (cancel if not sent by the 17th)"
+ ],
+ "turns": [
+  {
+   "n": 1,
+   "speaker": "agent",
+   "text": "Customer support, you're speaking with Riley."
+  },
+  {
+   "n": 2,
+   "speaker": "caller",
+   "text": "Hi Riley. I ordered an electric kettle this morning in black, and I'd like to change it to white."
+  },
+  {
+   "n": 3,
+   "speaker": "agent",
+   "text": "Sure, let me take a look. What's the order number?"
+  },
+  {
+   "n": 4,
+   "speaker": "caller",
+   "text": "It's 25963."
+  },
+  {
+   "n": 5,
+   "speaker": "agent",
+   "text": "Thank you."
+  },
+  {
+   "n": 6,
+   "speaker": "agent",
+   "text": "Okay. The kettle in black, 1,499 rupees. It hasn't been packed yet, so I can change it. The white one is the same price, but it's out of stock right now. We're expecting it back on Tuesday the 15th.",
+   "pause_before": 2.1
+  },
+  {
+   "n": 7,
+   "speaker": "caller",
+   "text": "Oh. And the black one would come when?"
+  },
+  {
+   "n": 8,
+   "speaker": "agent",
+   "text": "The black one would arrive on the 1st of December. If you change to white, it would be sent when the stock arrives, so it should reach you on Thursday the 17th."
+  },
+  {
+   "n": 9,
+   "speaker": "caller",
+   "text": "Hmm. I really prefer the white. It's for a white kitchen. I'll wait."
+  },
+  {
+   "n": 10,
+   "speaker": "agent",
+   "text": "Okay. I'm changing the order to the white kettle now."
+  },
+  {
+   "n": 11,
+   "speaker": "agent",
+   "text": "Done. The order now has the white kettle, and the expected delivery date is the 17th.",
+   "pause_before": 1.7
+  },
+  {
+   "n": 12,
+   "speaker": "caller",
+   "text": "Good. I'll get an email about that?"
+  },
+  {
+   "n": 13,
+   "speaker": "agent",
+   "text": "Yes. I'll send you an updated confirmation now with the white kettle and the new date."
+  },
+  {
+   "n": 14,
+   "speaker": "caller",
+   "text": "Thanks. But if the stock is late, I don't want to wait forever. If it isn't on its way by the 17th, could you just cancel it?"
+  },
+  {
+   "n": 15,
+   "speaker": "agent",
+   "text": "Of course. I've added a note to the order. If the white kettle hasn't been sent by the 17th, I'll cancel the order and refund the 1,499 rupees in full."
+  },
+  {
+   "n": 16,
+   "speaker": "caller",
+   "text": "Perfect. And I'm not paying anything until then?"
+  },
+  {
+   "n": 17,
+   "speaker": "agent",
+   "text": "You've already paid, so the money stays with the order. If we cancel, the full amount goes back to your card."
+  },
+  {
+   "n": 18,
+   "speaker": "caller",
+   "text": "Okay. That's fine."
+  },
+  {
+   "n": 19,
+   "speaker": "agent",
+   "text": "Is there anything else I can do?"
+  },
+  {
+   "n": 20,
+   "speaker": "caller",
+   "text": "Actually, does the white one have the same features? The temperature settings?"
+  },
+  {
+   "n": 21,
+   "speaker": "agent",
+   "text": "Yes, it's exactly the same kettle, with the five temperature settings and the keep-warm button. Only the colour is different."
+  },
+  {
+   "n": 22,
+   "speaker": "caller",
+   "text": "And the white one, does it show stains more? I've heard white kettles go yellow."
+  },
+  {
+   "n": 23,
+   "speaker": "agent",
+   "text": "The body is a matt plastic that stays white, and the inside is steel, so it doesn't stain. Just wipe the outside now and then."
+  },
+  {
+   "n": 24,
+   "speaker": "caller",
+   "text": "Okay. And the base, is that white too, or black?"
+  },
+  {
+   "n": 25,
+   "speaker": "agent",
+   "text": "The base is white as well, with a grey cable."
+  },
+  {
+   "n": 26,
+   "speaker": "caller",
+   "text": "Great. Thanks, Riley."
+  },
+  {
+   "n": 27,
+   "speaker": "agent",
+   "text": "You're welcome. Have a good day."
+  }
+ ],
+ "actions": [
+  {
+   "text": "Email the caller an updated confirmation with the white kettle and delivery on the 17th",
+   "owner": "agent",
+   "turn": 13
+  },
+  {
+   "text": "If the white kettle has not been sent by the 17th, cancel the order and refund 1,499 rupees",
+   "owner": "agent",
+   "turn": 15
+  }
+ ]
+}

@@ -1,0 +1,135 @@
+{
+ "call_id": "call-19",
+ "title": "Where is my rice cooker today",
+ "category": "delivery",
+ "urgency": "low",
+ "noise": false,
+ "traps": [
+  "no action item (the delivery is already on its way and nothing is promised)",
+  "small numbers spoken aloud (stops, kilos, cups)"
+ ],
+ "turns": [
+  {
+   "n": 1,
+   "speaker": "agent",
+   "text": "Customer support, you're speaking with Alex. How can I help?"
+  },
+  {
+   "n": 2,
+   "speaker": "caller",
+   "text": "Hi Alex. I'm just checking on a delivery. I've got a rice cooker coming today, and I'm not sure when."
+  },
+  {
+   "n": 3,
+   "speaker": "agent",
+   "text": "Sure, I can check that. What's the order number?"
+  },
+  {
+   "n": 4,
+   "speaker": "caller",
+   "text": "It's 91372."
+  },
+  {
+   "n": 5,
+   "speaker": "agent",
+   "text": "Thank you, one moment."
+  },
+  {
+   "n": 6,
+   "speaker": "agent",
+   "text": "Okay. The rice cooker is out for delivery today. The driver has six more stops before yours, so it should be with you early this afternoon.",
+   "pause_before": 2.0
+  },
+  {
+   "n": 7,
+   "speaker": "caller",
+   "text": "Early afternoon, that's fine. I'm working from home today anyway."
+  },
+  {
+   "n": 8,
+   "speaker": "agent",
+   "text": "Good. The tracking page also shows the driver on a map when there are only a few stops left, if you'd like to keep an eye on it."
+  },
+  {
+   "n": 9,
+   "speaker": "caller",
+   "text": "Oh, I didn't know that. Is that on the same page as the tracking number?"
+  },
+  {
+   "n": 10,
+   "speaker": "agent",
+   "text": "Yes, it's the same page. A map appears just under the delivery date when the driver is close."
+  },
+  {
+   "n": 11,
+   "speaker": "caller",
+   "text": "Great. And if I pop out to the shop for ten minutes, what happens?"
+  },
+  {
+   "n": 12,
+   "speaker": "agent",
+   "text": "You've chosen the safe place option, behind the side gate, so the driver can leave it there if you're out. You don't need to be home."
+  },
+  {
+   "n": 13,
+   "speaker": "caller",
+   "text": "Oh, I'd forgotten I'd set that. Perfect."
+  },
+  {
+   "n": 14,
+   "speaker": "agent",
+   "text": "And the rice cooker isn't heavy, about three kilos in the box, so it's fine to leave outside for a short time."
+  },
+  {
+   "n": 15,
+   "speaker": "caller",
+   "text": "That's good. One more thing. Does it come with a measuring cup? The last one I had came without one."
+  },
+  {
+   "n": 16,
+   "speaker": "agent",
+   "text": "Yes, it comes with a measuring cup and a rice spoon. They're inside the cooking pot."
+  },
+  {
+   "n": 17,
+   "speaker": "caller",
+   "text": "Lovely. And how much rice can it cook at once? I've got six people coming on Sunday."
+  },
+  {
+   "n": 18,
+   "speaker": "agent",
+   "text": "It's the 1.8-litre model, so it cooks up to ten cups of uncooked rice. Six people is no problem at all."
+  },
+  {
+   "n": 19,
+   "speaker": "caller",
+   "text": "Great. And is the inside pot non-stick?"
+  },
+  {
+   "n": 20,
+   "speaker": "agent",
+   "text": "Yes, it's non-stick, and it can go in the dishwasher. The cooker itself just needs a wipe."
+  },
+  {
+   "n": 21,
+   "speaker": "caller",
+   "text": "Lovely. That's everything, then."
+  },
+  {
+   "n": 22,
+   "speaker": "agent",
+   "text": "Great. Enjoy your rice cooker."
+  },
+  {
+   "n": 23,
+   "speaker": "caller",
+   "text": "Thanks, Alex. Bye."
+  },
+  {
+   "n": 24,
+   "speaker": "agent",
+   "text": "Bye."
+  }
+ ],
+ "actions": []
+}

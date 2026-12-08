@@ -1,0 +1,166 @@
+{
+ "call_id": "call-22",
+ "title": "Hold an order until after a trip",
+ "category": "order_change",
+ "urgency": "medium",
+ "noise": true,
+ "traps": [
+  "light background noise",
+  "travel dates and a new delivery date (Saturday the 12th) spoken aloud"
+ ],
+ "turns": [
+  {
+   "n": 1,
+   "speaker": "agent",
+   "text": "Customer support, this is Alex. How can I help?"
+  },
+  {
+   "n": 2,
+   "speaker": "caller",
+   "text": "Hi Alex. Sorry, I'm at the train station, so it's a bit loud. I've got an order coming on the 4th, but I've just found out I'll be away from the 3rd to the 11th. Can you hold it until I'm back?"
+  },
+  {
+   "n": 3,
+   "speaker": "agent",
+   "text": "Let me see what I can do. What's the order number?"
+  },
+  {
+   "n": 4,
+   "speaker": "caller",
+   "text": "It's 57720."
+  },
+  {
+   "n": 5,
+   "speaker": "agent",
+   "text": "Thank you, one moment."
+  },
+  {
+   "n": 6,
+   "speaker": "agent",
+   "text": "Okay. That's a cotton bedsheet set and a ceramic mug set, 3,180 rupees, due on Friday the 4th. It hasn't left the warehouse yet, so I can change the date.",
+   "pause_before": 2.3
+  },
+  {
+   "n": 7,
+   "speaker": "caller",
+   "text": "Great. I'm back on the 11th, late in the evening."
+  },
+  {
+   "n": 8,
+   "speaker": "agent",
+   "text": "Then the first day I can offer after that is Saturday the 12th. Does that work?"
+  },
+  {
+   "n": 9,
+   "speaker": "caller",
+   "text": "Saturday the 12th is good. I'll be home all day."
+  },
+  {
+   "n": 10,
+   "speaker": "agent",
+   "text": "Okay, I'm moving the delivery to Saturday the 12th now."
+  },
+  {
+   "n": 11,
+   "speaker": "caller",
+   "text": "Thank you. Is there a cost for that?"
+  },
+  {
+   "n": 12,
+   "speaker": "agent",
+   "text": "No, there's no charge for changing the date before the order ships."
+  },
+  {
+   "n": 13,
+   "speaker": "caller",
+   "text": "Brilliant. Sorry, can you say the date again? The announcements are really loud here."
+  },
+  {
+   "n": 14,
+   "speaker": "agent",
+   "text": "Saturday, the 12th of December."
+  },
+  {
+   "n": 15,
+   "speaker": "caller",
+   "text": "The 12th. Got it."
+  },
+  {
+   "n": 16,
+   "speaker": "agent",
+   "text": "I'll also send a text to your mobile in the next few minutes with the new date, so you have it in writing."
+  },
+  {
+   "n": 17,
+   "speaker": "caller",
+   "text": "Perfect. And the mugs, they'll be packed safely? Last time a mug came chipped."
+  },
+  {
+   "n": 18,
+   "speaker": "agent",
+   "text": "I'm sorry about last time. The mug set comes in its own box with card dividers, and I've added a fragile note to the order."
+  },
+  {
+   "n": 19,
+   "speaker": "caller",
+   "text": "Thank you. Will the date on the website change as well?"
+  },
+  {
+   "n": 20,
+   "speaker": "agent",
+   "text": "Yes, your orders page will show the 12th within the hour."
+  },
+  {
+   "n": 21,
+   "speaker": "caller",
+   "text": "Great. And the mugs are white, aren't they? I ordered them as a set of six."
+  },
+  {
+   "n": 22,
+   "speaker": "agent",
+   "text": "Yes, six white mugs, and the bedsheet set is the double size in light grey."
+  },
+  {
+   "n": 23,
+   "speaker": "caller",
+   "text": "Perfect. My partner will be home on the 12th too, so someone will be in."
+  },
+  {
+   "n": 24,
+   "speaker": "agent",
+   "text": "That's good. The driver doesn't need a signature for this order, but it's nice to have someone in for the mugs."
+  },
+  {
+   "n": 25,
+   "speaker": "caller",
+   "text": "Is there anything I need to do?"
+  },
+  {
+   "n": 26,
+   "speaker": "agent",
+   "text": "Nothing at all. Just be home on the 12th. If anything changes with your trip, call us before the 11th and we can move it again."
+  },
+  {
+   "n": 27,
+   "speaker": "caller",
+   "text": "Okay. Thanks, Alex. My train's here."
+  },
+  {
+   "n": 28,
+   "speaker": "agent",
+   "text": "Have a good trip."
+  }
+ ],
+ "actions": [
+  {
+   "text": "Move the delivery of order 57720 to Saturday the 12th",
+   "owner": "agent",
+   "turn": 10
+  },
+  {
+   "text": "Send the caller a text with the new delivery date",
+   "owner": "agent",
+   "turn": 16
+  }
+ ]
+}

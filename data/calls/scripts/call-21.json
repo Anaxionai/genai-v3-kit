@@ -1,0 +1,165 @@
+{
+ "call_id": "call-21",
+ "title": "Delete the account",
+ "category": "account",
+ "urgency": "low",
+ "noise": false,
+ "traps": [
+  "day counts spoken aloud (7 and 14 days)",
+  "store credit that will be lost"
+ ],
+ "turns": [
+  {
+   "n": 1,
+   "speaker": "agent",
+   "text": "Thanks for calling customer support, you're speaking with Jordan."
+  },
+  {
+   "n": 2,
+   "speaker": "caller",
+   "text": "Hi Jordan. I'd like to delete my account, please. I've moved abroad for work and I won't be ordering any more."
+  },
+  {
+   "n": 3,
+   "speaker": "agent",
+   "text": "I'm sorry to see you go, but of course. Before I start, can you confirm your last order number?"
+  },
+  {
+   "n": 4,
+   "speaker": "caller",
+   "text": "Sure. It's 12584."
+  },
+  {
+   "n": 5,
+   "speaker": "agent",
+   "text": "Thank you. And the name on the account?"
+  },
+  {
+   "n": 6,
+   "speaker": "caller",
+   "text": "Sky Morgan."
+  },
+  {
+   "n": 7,
+   "speaker": "agent",
+   "text": "Thank you, Sky. I can see there are no open orders and no returns in progress, so there's nothing in the way. There's one thing I should mention first. You have 150 rupees of store credit on the account. If the account is deleted, the credit is lost."
+  },
+  {
+   "n": 8,
+   "speaker": "caller",
+   "text": "Oh, I'd forgotten about that. Can it be paid out to my card instead?"
+  },
+  {
+   "n": 9,
+   "speaker": "agent",
+   "text": "I'm afraid store credit can only be spent in the shop. Some people use it on a small gift for someone at home before deleting."
+  },
+  {
+   "n": 10,
+   "speaker": "caller",
+   "text": "It's only 150 rupees. Never mind, I'll let it go."
+  },
+  {
+   "n": 11,
+   "speaker": "agent",
+   "text": "Okay. Here's how the deletion works. I'll send you an email now with a link to confirm you want the account deleted."
+  },
+  {
+   "n": 12,
+   "speaker": "caller",
+   "text": "Okay."
+  },
+  {
+   "n": 13,
+   "speaker": "agent",
+   "text": "You need to click it within seven days, or the request expires and the account stays open."
+  },
+  {
+   "n": 14,
+   "speaker": "caller",
+   "text": "Seven days. Fine."
+  },
+  {
+   "n": 15,
+   "speaker": "agent",
+   "text": "Once you've clicked it, the account is closed straight away, so you can't sign in. Then, after 14 days, your personal details are deleted for good."
+  },
+  {
+   "n": 16,
+   "speaker": "caller",
+   "text": "Why the 14 days?"
+  },
+  {
+   "n": 17,
+   "speaker": "agent",
+   "text": "It's a safety gap, in case someone deletes an account by mistake, or it wasn't really you. During those 14 days you can call us to stop it."
+  },
+  {
+   "n": 18,
+   "speaker": "caller",
+   "text": "That makes sense. What about my order history? I might need an invoice for my taxes."
+  },
+  {
+   "n": 19,
+   "speaker": "agent",
+   "text": "Good question. If you need invoices, download them from your orders page before you click the link. After the 14 days we keep only what the law asks us to keep, and you won't be able to see it."
+  },
+  {
+   "n": 20,
+   "speaker": "caller",
+   "text": "I'll download them tonight, then."
+  },
+  {
+   "n": 21,
+   "speaker": "agent",
+   "text": "Great. And you'll get one last email when the deletion is complete."
+  },
+  {
+   "n": 22,
+   "speaker": "caller",
+   "text": "Will you still send me marketing emails after I've clicked the link?"
+  },
+  {
+   "n": 23,
+   "speaker": "agent",
+   "text": "No, those stop straight away."
+  },
+  {
+   "n": 24,
+   "speaker": "caller",
+   "text": "And if I come back to the country one day and want to shop again, can I?"
+  },
+  {
+   "n": 25,
+   "speaker": "agent",
+   "text": "Of course. You'd just make a new account with your email address. It would start empty, without the old orders or the store credit."
+  },
+  {
+   "n": 26,
+   "speaker": "caller",
+   "text": "That's fine. I don't think it'll be soon, anyway. The job is for at least two years."
+  },
+  {
+   "n": 27,
+   "speaker": "caller",
+   "text": "Perfect. Thanks, Jordan."
+  },
+  {
+   "n": 28,
+   "speaker": "agent",
+   "text": "You're welcome. Good luck with the move."
+  }
+ ],
+ "actions": [
+  {
+   "text": "Email the caller a link to confirm the account deletion",
+   "owner": "agent",
+   "turn": 11
+  },
+  {
+   "text": "Click the deletion link within seven days, after downloading any invoices needed",
+   "owner": "caller",
+   "turn": 13
+  }
+ ]
+}

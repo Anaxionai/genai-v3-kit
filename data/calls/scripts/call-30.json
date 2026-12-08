@@ -1,0 +1,167 @@
+{
+ "call_id": "call-30",
+ "title": "Swap running shoes for trail shoes and pay the difference",
+ "category": "return",
+ "urgency": "medium",
+ "noise": false,
+ "traps": [
+  "a price difference (600 rupees) and a 48-hour payment link",
+  "three actions",
+  "a size spoken aloud"
+ ],
+ "turns": [
+  {
+   "n": 1,
+   "speaker": "agent",
+   "text": "Thanks for calling customer support, this is Jordan."
+  },
+  {
+   "n": 2,
+   "speaker": "caller",
+   "text": "Hi Jordan. I bought a pair of running shoes last week, and I'd like to swap them for the trail shoes instead. I've realised I mostly run on paths, not roads."
+  },
+  {
+   "n": 3,
+   "speaker": "agent",
+   "text": "That makes sense. Let me look at your order. What's the order number?"
+  },
+  {
+   "n": 4,
+   "speaker": "caller",
+   "text": "It's 46872."
+  },
+  {
+   "n": 5,
+   "speaker": "agent",
+   "text": "Thank you."
+  },
+  {
+   "n": 6,
+   "speaker": "agent",
+   "text": "I can see the running shoes, size 8, 3,400 rupees, delivered on the 21st. Have you run in them?",
+   "pause_before": 2.2
+  },
+  {
+   "n": 7,
+   "speaker": "caller",
+   "text": "Only on the treadmill at home, once, to try them. They're clean."
+  },
+  {
+   "n": 8,
+   "speaker": "agent",
+   "text": "That's fine. The trail shoes are 4,000 rupees, so there's a difference of 600 rupees. Do you want the same size, 8?"
+  },
+  {
+   "n": 9,
+   "speaker": "caller",
+   "text": "Yes, size 8. They fit well."
+  },
+  {
+   "n": 10,
+   "speaker": "agent",
+   "text": "Size 8 is in stock. Here's how it works. I'll send you a payment link for the 600 rupees by email. The link works for 48 hours."
+  },
+  {
+   "n": 11,
+   "speaker": "caller",
+   "text": "Okay. And then?"
+  },
+  {
+   "n": 12,
+   "speaker": "agent",
+   "text": "Once you've paid, we send the trail shoes, and the courier collects the running shoes when they deliver them."
+  },
+  {
+   "n": 13,
+   "speaker": "caller",
+   "text": "So I don't need to post anything?"
+  },
+  {
+   "n": 14,
+   "speaker": "agent",
+   "text": "No. Just have the running shoes in their box when the courier comes."
+  },
+  {
+   "n": 15,
+   "speaker": "caller",
+   "text": "Great. When would the trail shoes come?"
+  },
+  {
+   "n": 16,
+   "speaker": "agent",
+   "text": "If you pay today, they'd arrive on Monday the 7th."
+  },
+  {
+   "n": 17,
+   "speaker": "caller",
+   "text": "Monday the 7th. Fine. And if I don't pay within the 48 hours?"
+  },
+  {
+   "n": 18,
+   "speaker": "agent",
+   "text": "Then the link expires and nothing changes. You'd keep the running shoes, and you could call us again."
+  },
+  {
+   "n": 19,
+   "speaker": "caller",
+   "text": "Okay. I'll pay tonight."
+  },
+  {
+   "n": 20,
+   "speaker": "agent",
+   "text": "Perfect. Just so you know, the swap starts a new 30 days, so if the trail shoes don't fit, you can still swap them."
+  },
+  {
+   "n": 21,
+   "speaker": "caller",
+   "text": "Good to know. Do the trail shoes run the same size?"
+  },
+  {
+   "n": 22,
+   "speaker": "agent",
+   "text": "Most people take the same size. They're a little wider at the front, which many runners like on paths."
+  },
+  {
+   "n": 23,
+   "speaker": "caller",
+   "text": "That's great. Are they waterproof? It's often muddy where I run."
+  },
+  {
+   "n": 24,
+   "speaker": "agent",
+   "text": "They're not fully waterproof, but the top is water resistant, and the sole has a deep grip for mud. They dry quickly if you stuff them with newspaper."
+  },
+  {
+   "n": 25,
+   "speaker": "caller",
+   "text": "That's fine. I don't run in heavy rain anyway. Thanks, Jordan."
+  },
+  {
+   "n": 26,
+   "speaker": "agent",
+   "text": "You're welcome. Enjoy the paths."
+  }
+ ],
+ "actions": [
+  {
+   "text": "Email the caller a payment link for the 600 rupees difference, valid for 48 hours",
+   "owner": "agent",
+   "turn": 10
+  },
+  {
+   "text": "Send the trail shoes in size 8 once the caller has paid",
+   "owner": "agent",
+   "turn": 12
+  },
+  {
+   "text": "Have the running shoes in their box for the courier to collect when the trail shoes arrive",
+   "owner": "caller",
+   "turn": 14
+  },
+  {
+   "text": "Pay the 600 rupees through the payment link, tonight",
+   "owner": "caller",
+   "turn": 19
+  }
+ ]
+}

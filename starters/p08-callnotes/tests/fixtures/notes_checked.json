@@ -1,0 +1,14 @@
+{
+  "call_id": "call-99",
+  "summary": "The caller's kettle for order 58302 arrived with a cracked lid. The agent is sending a new lid.",
+  "actions": [
+    {"text": "Send a new lid today, to arrive by the 9th", "owner": "agent", "timestamp": "00:12",
+     "quote": "I'll send you a new lid today, it should arrive by the 9th."},
+    {"text": "Email a photo of the cracked lid", "owner": "caller", "timestamp": "00:32",
+     "quote": "Sure, I'll email it tonight."}
+  ],
+  "flagged": [
+    {"claim": "agent will refund the kettle in full [00:24]", "verdict": "not_in_call",
+     "reason": "No refund is offered in the call."}
+  ]
+}

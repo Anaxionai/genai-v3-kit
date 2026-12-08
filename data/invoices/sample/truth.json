@@ -1,0 +1,220 @@
+{
+  "student": "sample",
+  "tax_rates": [
+    0.0,
+    0.05,
+    0.18
+  ],
+  "invoices": [
+    {
+      "id": "sample-1",
+      "file": "sample-1.jpg",
+      "pages": 1,
+      "look": [
+        "photo"
+      ],
+      "planted": [],
+      "fields": {
+        "doc_type": "receipt",
+        "seller_name": "Omni Grocers",
+        "seller_gstin": "33ACNRC4481F7ZJ",
+        "invoice_number": "78503",
+        "invoice_date": "2025-12-04",
+        "due_date": null,
+        "buyer_name": null,
+        "subtotal": 1157.75,
+        "tax_total": 57.88,
+        "total": 1215.63
+      },
+      "line_items": [
+        {
+          "description": "Toor dal",
+          "quantity": 0.75,
+          "unit_price": 161.0,
+          "amount": 120.75
+        },
+        {
+          "description": "Tea powder 250 g",
+          "quantity": 3,
+          "unit_price": 132.0,
+          "amount": 396.0
+        },
+        {
+          "description": "Basmati rice",
+          "quantity": 1.25,
+          "unit_price": 148.0,
+          "amount": 185.0
+        },
+        {
+          "description": "Sugar",
+          "quantity": 1,
+          "unit_price": 46.0,
+          "amount": 46.0
+        },
+        {
+          "description": "Sunflower oil 1 L",
+          "quantity": 2,
+          "unit_price": 171.0,
+          "amount": 342.0
+        },
+        {
+          "description": "Milk 500 ml",
+          "quantity": 2,
+          "unit_price": 34.0,
+          "amount": 68.0
+        }
+      ],
+      "printed": {
+        "date_format": "dd-Mon-yyyy",
+        "money": "indian",
+        "currency": "",
+        "amount_in_words": false
+      }
+    },
+    {
+      "id": "sample-2",
+      "file": "sample-2.png",
+      "pages": 1,
+      "look": [
+        "rotated",
+        "faded"
+      ],
+      "planted": [],
+      "fields": {
+        "doc_type": "invoice",
+        "seller_name": "Sunpari Stationers",
+        "seller_gstin": "27UYZCJ2409P4Z4",
+        "invoice_number": "TI/26-27/0038",
+        "invoice_date": "2026-04-13",
+        "due_date": "2026-05-28",
+        "buyer_name": "Sunke Design Studio",
+        "subtotal": 7509.0,
+        "tax_total": 1351.62,
+        "total": 8860.62
+      },
+      "line_items": [
+        {
+          "description": "Ball pens, box of 10",
+          "quantity": 25,
+          "unit_price": 126.52,
+          "amount": 3163.0
+        },
+        {
+          "description": "Spiral notebook A5",
+          "quantity": 12,
+          "unit_price": 111.0,
+          "amount": 1332.0
+        },
+        {
+          "description": "Stapler, heavy duty",
+          "quantity": 5,
+          "unit_price": 379.4,
+          "amount": 1897.0
+        },
+        {
+          "description": "A4 copier paper, 500 sheets",
+          "quantity": 2,
+          "unit_price": 323.0,
+          "amount": 646.0
+        },
+        {
+          "description": "Box files",
+          "quantity": 3,
+          "unit_price": 157.0,
+          "amount": 471.0
+        }
+      ],
+      "printed": {
+        "date_format": "dd/mm/yyyy",
+        "money": "indian",
+        "currency": "₹",
+        "amount_in_words": false
+      }
+    },
+    {
+      "id": "sample-3",
+      "file": "sample-3.pdf",
+      "pages": 2,
+      "look": [
+        "multipage"
+      ],
+      "planted": [
+        "total_mismatch"
+      ],
+      "fields": {
+        "doc_type": "invoice",
+        "seller_name": "Omthumi Couriers",
+        "seller_gstin": "32DURTZ8853A4ZN",
+        "invoice_number": "TI/26-27/0875",
+        "invoice_date": "2026-06-07",
+        "due_date": "2026-09-05",
+        "buyer_name": "Fernhill Software Pvt Ltd",
+        "subtotal": 5179.58,
+        "tax_total": 932.32,
+        "total": 1611.9
+      },
+      "line_items": [
+        {
+          "description": "Bulk shipment, per box",
+          "quantity": 1,
+          "unit_price": 888.47,
+          "amount": 888.47
+        },
+        {
+          "description": "Pickup charge",
+          "quantity": 6,
+          "unit_price": 89.0,
+          "amount": 534.0
+        },
+        {
+          "description": "Cash on delivery fee",
+          "quantity": 12,
+          "unit_price": 41.63,
+          "amount": 499.56
+        },
+        {
+          "description": "Document courier, local",
+          "quantity": 2,
+          "unit_price": 104.16,
+          "amount": 208.32
+        },
+        {
+          "description": "Parcel courier, per kg",
+          "quantity": 0.75,
+          "unit_price": 165.17,
+          "amount": 123.88
+        },
+        {
+          "description": "Insurance cover",
+          "quantity": 5,
+          "unit_price": 140.47,
+          "amount": 702.35
+        },
+        {
+          "description": "Express delivery surcharge",
+          "quantity": 1,
+          "unit_price": 219.0,
+          "amount": 219.0
+        },
+        {
+          "description": "Return to sender",
+          "quantity": 4,
+          "unit_price": 186.0,
+          "amount": 744.0
+        },
+        {
+          "description": "Packing material",
+          "quantity": 10,
+          "unit_price": 126.0,
+          "amount": 1260.0
+        }
+      ],
+      "printed": {
+        "date_format": "dd.mm.yyyy",
+        "money": "indian",
+        "currency": "₹",
+        "amount_in_words": false
+      }
+    }
+  ]
+}

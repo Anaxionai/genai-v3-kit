@@ -1,0 +1,7 @@
+[
+  {
+    "id": "j00",
+    "job": "An example only: what is 18% of 42,500?",
+    "check": {"tools": ["calculate"], "answer_has": ["7650"]}
+  }
+]

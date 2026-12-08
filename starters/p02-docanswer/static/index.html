@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DocAnswer</title>
+  <!-- TODO(task 25): a <style> with a readable width, and grey for a refusal. -->
+</head>
+<body>
+  <!--
+    TODO(task 25): build the question page in this one file.
+    - a heading, a <form> with a <label> and <textarea name="question" required minlength="3">,
+      a submit button, then <p id="answer">, <ul id="sources"> and <p id="timing">;
+    - a <script> at the end: on submit, preventDefault(), disable the button, clear #answer,
+      and open new EventSource("/ask/stream?question=" + encodeURIComponent(question));
+    - on "delta", add JSON.parse(e.data) to #answer; on "done", replace it with the checked
+      answer, list the sources with createElement, close the source, enable the button;
+    - a refusal in grey without sources; on "error", "Cannot reach DocAnswer", close, enable;
+    - the times to the first delta and to done in #timing;
+    - model text reaches the page only through textContent, never innerHTML.
+  -->
+</body>
+</html>

@@ -1,0 +1,24 @@
+[project]
+name = "invoicescan"
+version = "0.1.0"
+description = "InvoiceScan: read invoices with a vision model, check them and send the unsure ones to a person."
+requires-python = ">=3.12"
+dependencies = [
+    "google-genai==3.6.1",
+    "pydantic==2.14.4",
+    "python-dotenv==1.2.4",
+]
+
+[dependency-groups]
+dev = [
+    "pytest==9.2.0",
+    "ruff==0.17.6",
+]
+
+[tool.pytest.ini_options]
+# The tests import schema.py, extract.py and the rest from this folder.
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 110

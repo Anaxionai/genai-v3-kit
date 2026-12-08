@@ -1,0 +1,14 @@
+{
+  "call_id": "call-99",
+  "audio_seconds": 41.5,
+  "seconds_taken": 6.2,
+  "segments": [
+    {"start": 0.4, "end": 3.8, "text": "Thanks for calling customer support, you're speaking with Sam."},
+    {"start": 4.6, "end": 11.2, "text": "Hi Sam. My kettle arrived with a cracked lid. The order number is 58302."},
+    {"start": 12.0, "end": 17.9, "text": "I'm sorry about that. I'll send you a new lid today, it should arrive by the 9th."},
+    {"start": 18.5, "end": 24.0, "text": "Great. Should I send the cracked one back?"},
+    {"start": 24.8, "end": 31.6, "text": "No need. Please send me a photo of the lid by email so I can close the case."},
+    {"start": 32.3, "end": 35.0, "text": "Sure, I'll email it tonight."},
+    {"start": 35.9, "end": 41.1, "text": "Thank you. Have a good evening."}
+  ]
+}

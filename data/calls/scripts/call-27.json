@@ -1,0 +1,156 @@
+{
+ "call_id": "call-27",
+ "title": "Two missed deliveries and a redelivery on Saturday",
+ "category": "delivery",
+ "urgency": "medium",
+ "noise": false,
+ "traps": [
+  "dates spoken aloud",
+  "a delivery code the caller must give the driver"
+ ],
+ "turns": [
+  {
+   "n": 1,
+   "speaker": "agent",
+   "text": "Thanks for calling customer support, you're through to Riley."
+  },
+  {
+   "n": 2,
+   "speaker": "caller",
+   "text": "Hi Riley. The courier has tried to deliver my parcel twice, and both times I was at work. Now it says it's at the depot."
+  },
+  {
+   "n": 3,
+   "speaker": "agent",
+   "text": "I'm sorry, that's frustrating. Let me find it. What's the order number?"
+  },
+  {
+   "n": 4,
+   "speaker": "caller",
+   "text": "90251."
+  },
+  {
+   "n": 5,
+   "speaker": "agent",
+   "text": "Thank you."
+  },
+  {
+   "n": 6,
+   "speaker": "agent",
+   "text": "I can see it. It's a bluetooth speaker and a desk lamp. The courier tried on the 24th and the 25th, and it's now at their depot. They keep parcels for seven days, so it's there until the 2nd.",
+   "pause_before": 2.3
+  },
+  {
+   "n": 7,
+   "speaker": "caller",
+   "text": "I can't get to the depot. It's on the other side of town, and I don't drive."
+  },
+  {
+   "n": 8,
+   "speaker": "agent",
+   "text": "That's okay. I can book a redelivery instead. Are you at home on any day this week or next?"
+  },
+  {
+   "n": 9,
+   "speaker": "caller",
+   "text": "Saturdays. I'm always home on a Saturday."
+  },
+  {
+   "n": 10,
+   "speaker": "agent",
+   "text": "Then I can book it for Saturday the 5th. Because the depot only keeps it until the 2nd, I'll ask them to hold it longer for this redelivery."
+  },
+  {
+   "n": 11,
+   "speaker": "caller",
+   "text": "Thank you. Will they actually come this time?"
+  },
+  {
+   "n": 12,
+   "speaker": "agent",
+   "text": "Yes, Saturday deliveries are booked for a fixed day. They'll come between eight and two."
+  },
+  {
+   "n": 13,
+   "speaker": "caller",
+   "text": "Okay. Do I need to do anything?"
+  },
+  {
+   "n": 14,
+   "speaker": "agent",
+   "text": "Yes, one thing. On Saturday morning, you'll get a text with a four-digit delivery code. The driver will ask you for that code before handing over the parcel, so please have your phone with you."
+  },
+  {
+   "n": 15,
+   "speaker": "caller",
+   "text": "Okay, I'll have it ready. Why do they need a code?"
+  },
+  {
+   "n": 16,
+   "speaker": "agent",
+   "text": "The speaker is over 2,000 rupees, so the courier asks for a code to make sure it goes to the right person."
+  },
+  {
+   "n": 17,
+   "speaker": "caller",
+   "text": "That makes sense. Can I get a text when they're close?"
+  },
+  {
+   "n": 18,
+   "speaker": "agent",
+   "text": "Yes, that's automatic for Saturday deliveries. You'll get a message when the driver is about 30 minutes away."
+  },
+  {
+   "n": 19,
+   "speaker": "caller",
+   "text": "Great. And if something goes wrong again?"
+  },
+  {
+   "n": 20,
+   "speaker": "agent",
+   "text": "Then call us, and we'll send it to a pickup point near you instead."
+  },
+  {
+   "n": 21,
+   "speaker": "caller",
+   "text": "Is there a pickup point near me? I'm not sure I've seen one."
+  },
+  {
+   "n": 22,
+   "speaker": "agent",
+   "text": "The nearest one is a shop about ten minutes' walk from you. It's open until nine in the evening, every day."
+  },
+  {
+   "n": 23,
+   "speaker": "caller",
+   "text": "Oh, that's useful. Maybe I'll use that next time, instead of waiting for a Saturday."
+  },
+  {
+   "n": 24,
+   "speaker": "agent",
+   "text": "You can choose it at the checkout. It's free, and you get a text when the parcel is ready to collect."
+  },
+  {
+   "n": 25,
+   "speaker": "caller",
+   "text": "Okay. Thanks, Riley."
+  },
+  {
+   "n": 26,
+   "speaker": "agent",
+   "text": "You're welcome. Enjoy your weekend."
+  }
+ ],
+ "actions": [
+  {
+   "text": "Book a redelivery for Saturday the 5th and ask the depot to hold the parcel until then",
+   "owner": "agent",
+   "turn": 10
+  },
+  {
+   "text": "Be at home on Saturday the 5th with the phone, and give the driver the four-digit delivery code from the text",
+   "owner": "caller",
+   "turn": 14
+  }
+ ]
+}

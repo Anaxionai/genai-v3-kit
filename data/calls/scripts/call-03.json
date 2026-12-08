@@ -1,0 +1,151 @@
+{
+ "call_id": "call-03",
+ "title": "Locked out of the account with an order going out today",
+ "category": "account",
+ "urgency": "high",
+ "noise": false,
+ "traps": [
+  "mixed topics (account and an order)",
+  "a time limit"
+ ],
+ "turns": [
+  {
+   "n": 1,
+   "speaker": "agent",
+   "text": "Thanks for calling customer support, you're through to Alex."
+  },
+  {
+   "n": 2,
+   "speaker": "caller",
+   "text": "Hi Alex. I can't get into my account. I've tried my password three times and now it says the account is locked."
+  },
+  {
+   "n": 3,
+   "speaker": "agent",
+   "text": "I'm sorry, that's frustrating. After three wrong passwords the account locks for your safety. Have you tried the forgot password link?"
+  },
+  {
+   "n": 4,
+   "speaker": "caller",
+   "text": "Yes, twice. The email never arrives. I've checked the spam folder as well."
+  },
+  {
+   "n": 5,
+   "speaker": "agent",
+   "text": "Okay. Can you tell me the email address on the account? Just the first part before the at sign is enough."
+  },
+  {
+   "n": 6,
+   "speaker": "caller",
+   "text": "It starts with taylor dot reed."
+  },
+  {
+   "n": 7,
+   "speaker": "agent",
+   "text": "Thank you. And can you confirm the last order you placed?"
+  },
+  {
+   "n": 8,
+   "speaker": "caller",
+   "text": "It's a hiking backpack, order 64230. That's actually why I'm in a hurry. It says it ships today and I want to change the size before it goes."
+  },
+  {
+   "n": 9,
+   "speaker": "agent",
+   "text": "Let me check both things."
+  },
+  {
+   "n": 10,
+   "speaker": "agent",
+   "text": "Right. The account is locked, as you said, and I can see why the reset emails didn't reach you. There's a typing mistake in the email address on the account. The name is missing a letter.",
+   "pause_before": 2.4
+  },
+  {
+   "n": 11,
+   "speaker": "caller",
+   "text": "Oh no. I must have typed it wrong when I signed up."
+  },
+  {
+   "n": 12,
+   "speaker": "agent",
+   "text": "It happens. I can't change the email address myself while the account is locked, but I can unlock it now and send the reset link to the address you just gave me, once you confirm the change."
+  },
+  {
+   "n": 13,
+   "speaker": "caller",
+   "text": "Yes, please."
+  },
+  {
+   "n": 14,
+   "speaker": "agent",
+   "text": "Done. The account is unlocked. The link is on its way to the corrected address. It works for 24 hours, so please use it today."
+  },
+  {
+   "n": 15,
+   "speaker": "caller",
+   "text": "Okay, I can see it coming in now. Thank you. And the backpack?"
+  },
+  {
+   "n": 16,
+   "speaker": "agent",
+   "text": "The backpack hasn't been packed yet. I've put a hold on it for two hours, so you have time to sign in and change the size yourself."
+  },
+  {
+   "n": 17,
+   "speaker": "caller",
+   "text": "Two hours. That's fine. I'll do it as soon as I'm in."
+  },
+  {
+   "n": 18,
+   "speaker": "agent",
+   "text": "Great. If the hold runs out before you change it, the order will go as it is, and you'd need to swap it after it arrives."
+  },
+  {
+   "n": 19,
+   "speaker": "caller",
+   "text": "Understood. I'll do it straight away. What size is it now, by the way? I can't remember what I picked."
+  },
+  {
+   "n": 20,
+   "speaker": "agent",
+   "text": "It's the 40-litre backpack in a size small. The medium has a longer back, for people over about 170 centimetres."
+  },
+  {
+   "n": 21,
+   "speaker": "caller",
+   "text": "Then I definitely need the medium. Thanks."
+  },
+  {
+   "n": 22,
+   "speaker": "agent",
+   "text": "Is there anything else I can help with?"
+  },
+  {
+   "n": 23,
+   "speaker": "caller",
+   "text": "No, that's all. Thanks, Alex, you've saved me a lot of trouble."
+  },
+  {
+   "n": 24,
+   "speaker": "agent",
+   "text": "My pleasure. Have a good afternoon."
+  }
+ ],
+ "actions": [
+  {
+   "text": "Unlock the account and send the password reset link to the corrected email address",
+   "owner": "agent",
+   "turn": 12
+  },
+  {
+   "text": "Use the reset link within 24 hours",
+   "owner": "caller",
+   "turn": 14
+  },
+  {
+   "text": "Sign in and change the backpack size on order 64230 within the two-hour hold",
+   "owner": "caller",
+   "turn": 16
+  }
+ ]
+}
