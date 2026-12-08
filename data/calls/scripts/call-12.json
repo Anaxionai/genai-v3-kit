@@ -1,0 +1,150 @@
+{
+ "call_id": "call-12",
+ "title": "Change the email address on the account",
+ "category": "account",
+ "urgency": "medium",
+ "noise": false,
+ "traps": [
+  "a 24-hour limit",
+  "a request done on the call (texts turned off) that is not an action item"
+ ],
+ "turns": [
+  {
+   "n": 1,
+   "speaker": "agent",
+   "text": "Thanks for calling customer support, you're speaking with Riley."
+  },
+  {
+   "n": 2,
+   "speaker": "caller",
+   "text": "Hello Riley. I need to change the email address on my account. I'm closing my old email account at the end of the month."
+  },
+  {
+   "n": 3,
+   "speaker": "agent",
+   "text": "I can help with that. For security, I'll need to ask you a couple of questions first. Can you tell me your last order number?"
+  },
+  {
+   "n": 4,
+   "speaker": "caller",
+   "text": "Let me find it. It's 18537."
+  },
+  {
+   "n": 5,
+   "speaker": "agent",
+   "text": "Thank you. And what did you order?"
+  },
+  {
+   "n": 6,
+   "speaker": "caller",
+   "text": "A steel water bottle and a yoga mat."
+  },
+  {
+   "n": 7,
+   "speaker": "agent",
+   "text": "That's right. Thank you. Now, what's the new email address? You can spell it out slowly."
+  },
+  {
+   "n": 8,
+   "speaker": "caller",
+   "text": "It's my first name and my surname together, at the same provider as before. Kim Patel, so kim patel, all one word."
+  },
+  {
+   "n": 9,
+   "speaker": "agent",
+   "text": "Thank you. I've typed in the new address. Here's how it works. I'll send a confirmation link to the new address now. You have to click it within 24 hours, or the change is cancelled."
+  },
+  {
+   "n": 10,
+   "speaker": "caller",
+   "text": "Within 24 hours. Okay."
+  },
+  {
+   "n": 11,
+   "speaker": "agent",
+   "text": "We'll also send a short message to your old address to say the email was changed. That's just in case it wasn't you who asked."
+  },
+  {
+   "n": 12,
+   "speaker": "caller",
+   "text": "That makes sense. Will my order history stay the same?"
+  },
+  {
+   "n": 13,
+   "speaker": "agent",
+   "text": "Yes, everything stays: your orders, your saved addresses and your wishlist. Only the email address changes."
+  },
+  {
+   "n": 14,
+   "speaker": "caller",
+   "text": "Good. While I've got you, can you stop the text messages about offers? I get about three a week."
+  },
+  {
+   "n": 15,
+   "speaker": "agent",
+   "text": "Of course. I've turned off the offer texts now. You'll still get texts about your deliveries, unless you want those off too."
+  },
+  {
+   "n": 16,
+   "speaker": "caller",
+   "text": "No, the delivery texts are useful. Keep those."
+  },
+  {
+   "n": 17,
+   "speaker": "agent",
+   "text": "Done. So, the link is on its way. I can see it's been sent just now."
+  },
+  {
+   "n": 18,
+   "speaker": "caller",
+   "text": "Let me check. Yes, it's there. Should I click it now?"
+  },
+  {
+   "n": 19,
+   "speaker": "agent",
+   "text": "You can, or any time in the next 24 hours. After that, the next time you sign in, you use the new email address with your same password."
+  },
+  {
+   "n": 20,
+   "speaker": "caller",
+   "text": "Okay. And my password stays the same? I don't need to make a new one?"
+  },
+  {
+   "n": 21,
+   "speaker": "agent",
+   "text": "That's right, the password doesn't change. But if you haven't changed it for a long time, it's a good moment to do it."
+  },
+  {
+   "n": 22,
+   "speaker": "caller",
+   "text": "I'll think about it. Will the change affect the order I placed on Monday? It hasn't arrived yet."
+  },
+  {
+   "n": 23,
+   "speaker": "agent",
+   "text": "No. The delivery texts go to your phone, and the delivery email will go to the new address once you've clicked the link."
+  },
+  {
+   "n": 24,
+   "speaker": "caller",
+   "text": "Okay. I'll click it now, then. Thank you, Riley."
+  },
+  {
+   "n": 25,
+   "speaker": "agent",
+   "text": "You're welcome. Have a good day."
+  }
+ ],
+ "actions": [
+  {
+   "text": "Click the confirmation link sent to the new email address within 24 hours",
+   "owner": "caller",
+   "turn": 9
+  },
+  {
+   "text": "Sign in with the new email address and the same password from now on",
+   "owner": "caller",
+   "turn": 19
+  }
+ ]
+}

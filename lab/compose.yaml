@@ -1,0 +1,84 @@
+# The course lab: PostgreSQL with pgvector, Arize Phoenix, Mailpit and (only as a fallback) Ollama.
+# One Compose project, four profiles. Start only the profile a task names, from this folder (~/genai-kit/lab):
+#
+#   docker compose --profile db up -d                    PostgreSQL 18 + pgvector  localhost:5432
+#   docker compose --profile trace up -d                 Arize Phoenix             http://localhost:6006 (OTLP gRPC 4317)
+#   docker compose --profile db --profile trace up -d    both at once (P6, P11)
+#   docker compose --profile mail up -d                  Mailpit                   SMTP localhost:1025, web http://localhost:8025
+#   docker compose --profile ollama up -d                Ollama                    http://localhost:11434 (only without native Ollama)
+#
+# Stop with the same profile:  docker compose --profile db down      (keeps the data)
+#                              docker compose --profile db down -v   (deletes the data volume too)
+# Image versions are pinned here and listed in ../VERSIONS.md. Every port listens on this laptop only (127.0.0.1).
+name: genai-lab
+
+services:
+  # docker exec -it genai-lab-postgres-1 psql -U genai -d <database>
+  postgres:
+    image: pgvector/pgvector:0.8.7-pg18-trixie
+    profiles: [db]
+    environment:
+      POSTGRES_USER: genai
+      POSTGRES_PASSWORD: genai          # a lab password on your own laptop only; never use it anywhere else
+      POSTGRES_DB: genai
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      # PostgreSQL 18 images keep their data under /var/lib/postgresql/18/; mount the parent folder.
+      - pgdata:/var/lib/postgresql
+      # Runs once, on the first start with an empty volume: the course databases and the vector extension.
+      - ./init:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      # Over TCP: on the first start the init scripts run on a socket-only server, so "healthy" waits for the real one.
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U genai -d genai"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+    restart: unless-stopped
+
+  # Open http://localhost:6006. Python sends traces to PHOENIX_COLLECTOR_ENDPOINT=http://127.0.0.1:6006/v1/traces
+  phoenix:
+    image: arizephoenix/phoenix:version-22.0.1
+    profiles: [trace]
+    environment:
+      PHOENIX_WORKING_DIR: /mnt/data    # Phoenix keeps its SQLite database of traces here
+      # Phoenix 22 asks for a sign-in when it listens beyond localhost, as it does inside a container.
+      # The ports below are published on 127.0.0.1 only, so the lab switches sign-in off.
+      PHOENIX_ENABLE_AUTH: "false"
+    ports:
+      - "127.0.0.1:6006:6006"           # web page, API and OTLP over HTTP
+      - "127.0.0.1:4317:4317"           # OTLP over gRPC
+    volumes:
+      - phoenix-data:/mnt/data
+    restart: unless-stopped
+
+  # Emails sent to localhost:1025 never leave the laptop. Read them at http://localhost:8025.
+  # No volume: Mailpit keeps messages in memory, so `down` deletes them (`stop` and `start` keep them).
+  # To use it in your own compose.yaml, copy this service and delete the `profiles:` line; then SMTP_HOST=mailpit.
+  mailpit:
+    image: axllent/mailpit:v1.34.0
+    profiles: [mail]
+    ports:
+      - "127.0.0.1:1025:1025"           # SMTP: your code sends here
+      - "127.0.0.1:8025:8025"           # web page and API: you read the emails here
+    environment:
+      MP_MAX_MESSAGES: 500
+      MP_SMTP_AUTH_ACCEPT_ANY: 1
+      MP_SMTP_AUTH_ALLOW_INSECURE: 1
+    restart: unless-stopped
+
+  # Only in the dev container or on a laptop without native Ollama: both use port 11434, never run both.
+  # docker exec -it genai-lab-ollama-1 ollama pull <LOCAL_MODEL from models.md>
+  ollama:
+    image: ollama/ollama:0.40.18
+    profiles: [ollama]
+    ports:
+      - "127.0.0.1:11434:11434"
+    volumes:
+      - ollama-models:/root/.ollama     # pulled models survive `down`; `down -v` deletes them
+    restart: unless-stopped
+
+volumes:
+  pgdata:
+  phoenix-data:
+  ollama-models:

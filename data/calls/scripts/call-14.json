@@ -1,0 +1,162 @@
+{
+ "call_id": "call-14",
+ "title": "Cancel a duplicate order before it ships",
+ "category": "order_change",
+ "urgency": "high",
+ "noise": false,
+ "traps": [
+  "two order numbers that differ by one digit (70415 kept, 70416 cancelled)",
+  "amounts spoken aloud"
+ ],
+ "turns": [
+  {
+   "n": 1,
+   "speaker": "agent",
+   "text": "Thanks for calling customer support, you're through to Alex."
+  },
+  {
+   "n": 2,
+   "speaker": "caller",
+   "text": "Hi Alex. I need to cancel an order quickly. I placed the same order twice by mistake last night, and one of them says it's shipping today."
+  },
+  {
+   "n": 3,
+   "speaker": "agent",
+   "text": "Let's catch it before it goes. Do you have both order numbers?"
+  },
+  {
+   "n": 4,
+   "speaker": "caller",
+   "text": "Yes. The first one is 70415, and the second one, the mistake, is 70416."
+  },
+  {
+   "n": 5,
+   "speaker": "agent",
+   "text": "So you want to keep 70415 and cancel 70416?"
+  },
+  {
+   "n": 6,
+   "speaker": "caller",
+   "text": "Yes, exactly. Keep the first, cancel the second."
+  },
+  {
+   "n": 7,
+   "speaker": "agent",
+   "text": "Let me check where 70416 is."
+  },
+  {
+   "n": 8,
+   "speaker": "agent",
+   "text": "Okay. Order 70416 is an office chair, 3,850 rupees. It's been picked but not packed yet, so I can still cancel it.",
+   "pause_before": 2.2
+  },
+  {
+   "n": 9,
+   "speaker": "caller",
+   "text": "Phew. Please do."
+  },
+  {
+   "n": 10,
+   "speaker": "agent",
+   "text": "Cancelling it now."
+  },
+  {
+   "n": 11,
+   "speaker": "agent",
+   "text": "Done. Order 70416 is cancelled. Order 70415 is untouched and still on its way.",
+   "pause_before": 1.6
+  },
+  {
+   "n": 12,
+   "speaker": "caller",
+   "text": "Thank you. What about the money? I paid for both."
+  },
+  {
+   "n": 13,
+   "speaker": "agent",
+   "text": "The refund of 3,850 rupees for 70416 goes back to your card. It takes five to seven working days to reach your account."
+  },
+  {
+   "n": 14,
+   "speaker": "caller",
+   "text": "Five to seven days. That's quite long."
+  },
+  {
+   "n": 15,
+   "speaker": "agent",
+   "text": "I know. The refund leaves us today, but banks take a few days to show it. You'll get an email with the cancellation and the refund amount within the hour."
+  },
+  {
+   "n": 16,
+   "speaker": "caller",
+   "text": "Okay. And the chair from the first order, when does that come?"
+  },
+  {
+   "n": 17,
+   "speaker": "agent",
+   "text": "Order 70415 is due on the 2nd of December."
+  },
+  {
+   "n": 18,
+   "speaker": "caller",
+   "text": "Great. Just to be sure, nothing will happen to 70415, will it?"
+  },
+  {
+   "n": 19,
+   "speaker": "agent",
+   "text": "No. I've only cancelled 70416. If you check your account, you'll see 70415 says processing and 70416 says cancelled."
+  },
+  {
+   "n": 20,
+   "speaker": "caller",
+   "text": "Yes, I can see that now. Brilliant. How did I even manage to order it twice?"
+  },
+  {
+   "n": 21,
+   "speaker": "agent",
+   "text": "It looks like the first order took a long time to confirm, and the button was pressed again. Both orders were made about a minute apart, at 11:52 last night."
+  },
+  {
+   "n": 22,
+   "speaker": "caller",
+   "text": "That sounds right. The page was really slow, so I clicked again."
+  },
+  {
+   "n": 23,
+   "speaker": "agent",
+   "text": "That's what usually happens. Next time, if the page is slow, check your orders page first. An order appears there as soon as it's made, even if the confirmation email takes longer."
+  },
+  {
+   "n": 24,
+   "speaker": "caller",
+   "text": "Good to know. I'll do that."
+  },
+  {
+   "n": 25,
+   "speaker": "agent",
+   "text": "Is there anything else I can help with?"
+  },
+  {
+   "n": 26,
+   "speaker": "caller",
+   "text": "No, that's it. Thank you, Alex, you've been really quick."
+  },
+  {
+   "n": 27,
+   "speaker": "agent",
+   "text": "You're welcome. Enjoy the chair."
+  }
+ ],
+ "actions": [
+  {
+   "text": "Refund 3,850 rupees for the cancelled order 70416 to the caller's card",
+   "owner": "agent",
+   "turn": 13
+  },
+  {
+   "text": "Email the caller the cancellation and refund details for order 70416 within the hour",
+   "owner": "agent",
+   "turn": 15
+  }
+ ]
+}

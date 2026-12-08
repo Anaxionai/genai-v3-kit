@@ -1,0 +1,172 @@
+{
+ "call_id": "call-28",
+ "title": "An order the caller did not place",
+ "category": "account",
+ "urgency": "high",
+ "noise": true,
+ "traps": [
+  "light background noise",
+  "four actions on two sides",
+  "an amount spoken aloud"
+ ],
+ "turns": [
+  {
+   "n": 1,
+   "speaker": "agent",
+   "text": "Customer support, this is Sam. How can I help?"
+  },
+  {
+   "n": 2,
+   "speaker": "caller",
+   "text": "Hi. I've just had an email saying thank you for my order, but I didn't order anything. Sorry, I'm in the kitchen, the extractor fan is on."
+  },
+  {
+   "n": 3,
+   "speaker": "agent",
+   "text": "That's alright, I can hear you. Let's look at it straight away. What's the order number on the email?"
+  },
+  {
+   "n": 4,
+   "speaker": "caller",
+   "text": "80654."
+  },
+  {
+   "n": 5,
+   "speaker": "agent",
+   "text": "Thank you."
+  },
+  {
+   "n": 6,
+   "speaker": "agent",
+   "text": "Okay, I can see it. Five phone chargers, 3,200 rupees, ordered 20 minutes ago and paid with the card saved on your account. The delivery address is not your usual one.",
+   "pause_before": 2.5
+  },
+  {
+   "n": 7,
+   "speaker": "caller",
+   "text": "That's definitely not me. Five chargers? Someone must have got into my account."
+  },
+  {
+   "n": 8,
+   "speaker": "agent",
+   "text": "It looks like it. I've cancelled the order now, so nothing will be sent. And I've locked your account, so nobody can place another order."
+  },
+  {
+   "n": 9,
+   "speaker": "caller",
+   "text": "Okay, thank you. What about the money?"
+  },
+  {
+   "n": 10,
+   "speaker": "agent",
+   "text": "The 3,200 rupees will go back to your card. It takes three to five working days."
+  },
+  {
+   "n": 11,
+   "speaker": "caller",
+   "text": "Should I cancel my card?"
+  },
+  {
+   "n": 12,
+   "speaker": "agent",
+   "text": "The card details are never shown on our site, so the person couldn't see the number. But I'd still call your bank and let them know, to be safe."
+  },
+  {
+   "n": 13,
+   "speaker": "caller",
+   "text": "Okay, I'll call them after this."
+  },
+  {
+   "n": 14,
+   "speaker": "agent",
+   "text": "Next, I'll send a password reset link to the email address on the account. Only you can open that."
+  },
+  {
+   "n": 15,
+   "speaker": "caller",
+   "text": "Okay, I've got it."
+  },
+  {
+   "n": 16,
+   "speaker": "agent",
+   "text": "Please set a new password today. Make it one you don't use anywhere else. If you used your old password on any other site, change it there too."
+  },
+  {
+   "n": 17,
+   "speaker": "caller",
+   "text": "I did use it on another site. I'll change that as well."
+  },
+  {
+   "n": 18,
+   "speaker": "agent",
+   "text": "Good. Once you've set the new password, the account unlocks. I've also removed the saved card, so you'll need to add it again for your next order."
+  },
+  {
+   "n": 19,
+   "speaker": "caller",
+   "text": "That's fine. Has anything else been changed on my account?"
+  },
+  {
+   "n": 20,
+   "speaker": "agent",
+   "text": "I can see a new delivery address was added today. I've deleted it. Nothing else has changed."
+  },
+  {
+   "n": 21,
+   "speaker": "caller",
+   "text": "Okay. Thank you, Sam, you've been really quick."
+  },
+  {
+   "n": 22,
+   "speaker": "agent",
+   "text": "You're welcome. You'll get an email confirming the cancelled order and the refund in the next hour."
+  },
+  {
+   "n": 23,
+   "speaker": "caller",
+   "text": "Thanks. How could they have got my password? I'm careful with it."
+  },
+  {
+   "n": 24,
+   "speaker": "agent",
+   "text": "Most often it's a password that was used on another site, and that site was hacked. People then try the same email and password on lots of shops."
+  },
+  {
+   "n": 25,
+   "speaker": "caller",
+   "text": "That's probably it, then. I'll use a different one for each site from now on."
+  },
+  {
+   "n": 26,
+   "speaker": "agent",
+   "text": "That's the best thing you can do. A password manager makes it easier."
+  },
+  {
+   "n": 27,
+   "speaker": "caller",
+   "text": "Okay. I'll go and change those passwords now."
+  }
+ ],
+ "actions": [
+  {
+   "text": "Refund the 3,200 rupees for the cancelled order 80654 to the caller's card",
+   "owner": "agent",
+   "turn": 10
+  },
+  {
+   "text": "Call the bank about the card that was used",
+   "owner": "caller",
+   "turn": 12
+  },
+  {
+   "text": "Send a password reset link to the email address on the account",
+   "owner": "agent",
+   "turn": 14
+  },
+  {
+   "text": "Set a new password today and change the password on any other site that used the old one",
+   "owner": "caller",
+   "turn": 16
+  }
+ ]
+}

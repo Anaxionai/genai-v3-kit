@@ -1,0 +1,26 @@
+# Secrets: your Gemini API key lives in .env and never goes to Git
+.env
+.env.*
+!.env.example
+
+# Made when you run the kit's scripts inside the kit
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.venv/
+node_modules/
+.ipynb_checkpoints/
+
+# Data, indexes, caches and models written by running a script inside the kit.
+# (The kit's own data/ folder is committed: only what you generate inside it is ignored.)
+data/**/out/
+starters/*/data/
+capstone/**/out/
+chroma/
+cache/
+models/
+*.gguf
+*.safetensors
+*.sqlite3
+*.db

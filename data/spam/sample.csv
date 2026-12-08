@@ -1,0 +1,21 @@
+id,text,label
+M0001,"I left the charger at the library, can you check? Hey Taylor, are we still meeting at the library at 1?",ham
+M0002,"Instant cash ₹5,000, low interest. Reply YES now. Act now!!",spam
+M0003,TopRewards VIP sale: FREE gift with every order. Visit secure-verify.example/login T&Cs apply.,spam
+M0004,"My phone broke, this is my new number. I'll pay you back on Thursday. :)",ham
+M0005,Call me when you get this. Did you finish the assignment for Friday? Thanks!,ham
+M0006,reminder: dentist on wednesday at 1. can you send me the notes from wednesday's class?,ham
+M0007,reminder: dentist on wednesday at 7. :),ham
+M0008,"Thanks for yesterday, it was great to catch up. Running 7 minutes late, sorry!",ham
+M0009,Send me your address and I'll post your jacket. Did your card work at the office?,ham
+M0010,"You are our lucky winner! Reply WIN to claim your ₹25,000 prize.",spam
+M0011,what's your new number? x,ham
+M0012,"Hello, how are you? Your electricity will be cut tonight at half 7, call the officer on 7903.",spam
+M0013,"Haha yes, that was so funny.",ham
+M0014,Can you send me the notes from Wednesday's class? See you.,ham
+M0015,Can you lend me some money for lunch?,ham
+M0016,"You are our lucky winner! Reply WIN to claim your ₹50,000 prize. Reply STOP to opt out.",spam
+M0017,I'll pay you back on Tuesday. x,ham
+M0018,"Is this real? ""Your card is suspended. Call now to reactivate, code 6801.""",ham
+M0019,"Get a loan of ₹5,000 in 24 hours, no documents! Apply: bit-prize.example/claim",spam
+M0020,"Ok, sounds good. Can we talk later? In a meeting.",ham

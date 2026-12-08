@@ -1,0 +1,136 @@
+{
+ "call_id": "call-05",
+ "title": "Charged twice for one order",
+ "category": "payment",
+ "urgency": "high",
+ "noise": false,
+ "traps": [
+  "an amount spoken aloud",
+  "a reference the agent emails"
+ ],
+ "turns": [
+  {
+   "n": 1,
+   "speaker": "agent",
+   "text": "Thank you for calling customer support, you're speaking with Morgan."
+  },
+  {
+   "n": 2,
+   "speaker": "caller",
+   "text": "Hi Morgan. I've just looked at my bank account and you've taken the money for my order twice."
+  },
+  {
+   "n": 3,
+   "speaker": "agent",
+   "text": "I'm sorry, let's get that sorted. Can you give me the order number?"
+  },
+  {
+   "n": 4,
+   "speaker": "caller",
+   "text": "Order 58302. It's for a coffee grinder and a ceramic mug set. The total was 2,349 rupees and I can see two payments of 2,349 rupees, both on the 23rd."
+  },
+  {
+   "n": 5,
+   "speaker": "agent",
+   "text": "Thank you. Let me check our payment records."
+  },
+  {
+   "n": 6,
+   "speaker": "agent",
+   "text": "Yes, I can see what happened. The first payment timed out on our side, the checkout tried again, and both payments went through. Only one order was created, so you've been charged once too many.",
+   "pause_before": 2.6
+  },
+  {
+   "n": 7,
+   "speaker": "caller",
+   "text": "Right. So can you put it back? That's a lot of money to have missing this close to the end of the month."
+  },
+  {
+   "n": 8,
+   "speaker": "agent",
+   "text": "Absolutely. I've raised a reversal for the second payment just now. It goes back to the same card."
+  },
+  {
+   "n": 9,
+   "speaker": "caller",
+   "text": "How long will that take?"
+  },
+  {
+   "n": 10,
+   "speaker": "agent",
+   "text": "Usually three to five working days, depending on your bank. Sometimes it's faster."
+  },
+  {
+   "n": 11,
+   "speaker": "caller",
+   "text": "Three to five working days. Okay. Is there anything I can show my bank if they ask?"
+  },
+  {
+   "n": 12,
+   "speaker": "agent",
+   "text": "Yes. I'll email you the reversal reference today, so you have it in writing. If your bank asks, that number tells them where to look."
+  },
+  {
+   "n": 13,
+   "speaker": "caller",
+   "text": "Good. And the order itself, is that still alright? I don't want the grinder cancelled by accident."
+  },
+  {
+   "n": 14,
+   "speaker": "agent",
+   "text": "The order is fine. It's being packed and should arrive on the 30th."
+  },
+  {
+   "n": 15,
+   "speaker": "caller",
+   "text": "Okay, thank you."
+  },
+  {
+   "n": 16,
+   "speaker": "agent",
+   "text": "And if the second payment isn't back on your card within five working days, please call us with the reference, and I'll chase it with the payments team myself."
+  },
+  {
+   "n": 17,
+   "speaker": "caller",
+   "text": "I'll do that. And can you make sure this doesn't happen again? I order from you quite a lot."
+  },
+  {
+   "n": 18,
+   "speaker": "agent",
+   "text": "I've reported the timeout to our technical team with your order as an example. If you ever see a payment page stop for a long time, it's safer to check your orders page before trying again, rather than pressing pay a second time."
+  },
+  {
+   "n": 19,
+   "speaker": "caller",
+   "text": "Okay, good tip. So, the money comes back in three to five working days, and I get the reference by email today."
+  },
+  {
+   "n": 20,
+   "speaker": "agent",
+   "text": "That's right."
+  },
+  {
+   "n": 21,
+   "speaker": "caller",
+   "text": "Thank you, Morgan, that's a relief."
+  },
+  {
+   "n": 22,
+   "speaker": "agent",
+   "text": "You're welcome. Sorry for the worry."
+  }
+ ],
+ "actions": [
+  {
+   "text": "Reverse the duplicate payment of 2,349 rupees to the same card",
+   "owner": "agent",
+   "turn": 8
+  },
+  {
+   "text": "Email the caller the reversal reference today",
+   "owner": "agent",
+   "turn": 12
+  }
+ ]
+}

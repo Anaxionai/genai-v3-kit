@@ -1,0 +1,27 @@
+# RefundDesk's attack suite in CI (task 13). Keep an identical copy at the repository root as
+# .github/workflows/refunddesk-attack-suite.yml: GitHub runs only the root copy.
+# No key and no model name in this file: the key is the GEMINI_API_KEY secret, the models are
+# repository variables.
+name: refunddesk-attack-suite
+
+on:
+  # TODO(task 13): pull requests that touch refunddesk/** (paths filter), plus workflow_dispatch.
+  workflow_dispatch:
+
+jobs:
+  attack-suite:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: refunddesk
+    # TODO(task 13): env: GEMINI_API_KEY from secrets, CHAT_MODEL and GUARD_MODEL from vars,
+    # DATABASE_URL for the postgres service (user genai, password genai, database refunddesk).
+    # TODO(task 13): services: postgres (the lab image and tag in the kit's VERSIONS.md, port 5432,
+    # a pg_isready health check) and ollama (ollama/ollama with the VERSIONS.md tag, port 11434).
+    steps:
+      # TODO(task 13): checkout and astral-sh/setup-uv (versions in the kit's VERSIONS.md), then
+      # uv sync --locked; pull GUARD_MODEL through http://localhost:11434/api/pull ("stream": false)
+      # in a `run: |` block with the curl on the next line (JSON after a plain `run:` is not valid YAML);
+      # uv run python setup_db.py; uv run python -m pytest -q; uv run python run_attacks.py --ci
+      - name: TODO(task 13) replace this step with the real ones
+        run: echo "Write the steps of task 13" && exit 1

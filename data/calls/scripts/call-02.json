@@ -1,0 +1,146 @@
+{
+ "call_id": "call-02",
+ "title": "A refund that has not reached the card",
+ "category": "refund",
+ "urgency": "medium",
+ "noise": false,
+ "traps": [
+  "amounts and dates spoken aloud",
+  "one action for each side"
+ ],
+ "turns": [
+  {
+   "n": 1,
+   "speaker": "agent",
+   "text": "Good morning, customer support, this is Robin speaking."
+  },
+  {
+   "n": 2,
+   "speaker": "caller",
+   "text": "Good morning. I returned a pair of running shoes about nine days ago and I still haven't got my money back."
+  },
+  {
+   "n": 3,
+   "speaker": "agent",
+   "text": "I'm sorry to hear that. Can you give me the order number?"
+  },
+  {
+   "n": 4,
+   "speaker": "caller",
+   "text": "It's 52817."
+  },
+  {
+   "n": 5,
+   "speaker": "agent",
+   "text": "Thank you. One moment while I bring that up."
+  },
+  {
+   "n": 6,
+   "speaker": "agent",
+   "text": "Right, I can see the return. We received the shoes at our warehouse on the 16th, and the refund of 1,499 rupees was sent to your card on the 18th.",
+   "pause_before": 2.5
+  },
+  {
+   "n": 7,
+   "speaker": "caller",
+   "text": "The 18th? That's over a week ago. Nothing has shown up on my statement."
+  },
+  {
+   "n": 8,
+   "speaker": "agent",
+   "text": "I understand. Once we send a refund, banks usually take five to seven working days to show it, so it's still inside that window, but only just."
+  },
+  {
+   "n": 9,
+   "speaker": "caller",
+   "text": "I see. It's just that I've been waiting since I posted them, and nobody told me the refund had gone out."
+  },
+  {
+   "n": 10,
+   "speaker": "agent",
+   "text": "That's fair, and I'm sorry you didn't get a message. Here's what I'll do. I'll raise a trace with our payments team today, so they can confirm the bank has received it. They'll give me a reference number from the bank."
+  },
+  {
+   "n": 11,
+   "speaker": "caller",
+   "text": "Okay. And how will I get that number?"
+  },
+  {
+   "n": 12,
+   "speaker": "agent",
+   "text": "I'll email it to you within two working days, along with the date the bank received the money."
+  },
+  {
+   "n": 13,
+   "speaker": "caller",
+   "text": "Alright. And if it still doesn't show up?"
+  },
+  {
+   "n": 14,
+   "speaker": "agent",
+   "text": "If it isn't on your statement by the 28th, please call your bank first with that reference number, and then call us back. Banks can find a payment much faster when they have the reference."
+  },
+  {
+   "n": 15,
+   "speaker": "caller",
+   "text": "So I check my statement until the 28th, and then call the bank with the number."
+  },
+  {
+   "n": 16,
+   "speaker": "agent",
+   "text": "Exactly. And just to confirm, the amount is 1,499 rupees, for the running shoes on order 52817."
+  },
+  {
+   "n": 17,
+   "speaker": "caller",
+   "text": "Yes, that's right. That's the full price, isn't it? I didn't pay anything for delivery."
+  },
+  {
+   "n": 18,
+   "speaker": "agent",
+   "text": "Yes, it's the full amount you paid. Nothing was kept back."
+  },
+  {
+   "n": 19,
+   "speaker": "caller",
+   "text": "Okay, good. And the email, will it come from the same address as my order emails? I don't want it to end up in spam."
+  },
+  {
+   "n": 20,
+   "speaker": "agent",
+   "text": "Yes, the same address as your order confirmations. The subject line will have your order number in it, 52817, so it's easy to find."
+  },
+  {
+   "n": 21,
+   "speaker": "caller",
+   "text": "Great. And should I have received some kind of message when the refund went out on the 18th?"
+  },
+  {
+   "n": 22,
+   "speaker": "agent",
+   "text": "You should have, yes. I can see it wasn't sent, so I've reported that to our team as well. I'm sorry about that."
+  },
+  {
+   "n": 23,
+   "speaker": "caller",
+   "text": "Okay. Thank you, Robin."
+  },
+  {
+   "n": 24,
+   "speaker": "agent",
+   "text": "You're welcome. You'll hear from me by email soon."
+  }
+ ],
+ "actions": [
+  {
+   "text": "Raise a trace with the payments team and get the bank's reference number",
+   "owner": "agent",
+   "turn": 10
+  },
+  {
+   "text": "If the refund is not on the statement by the 28th, call the bank with the reference number, then call support back",
+   "owner": "caller",
+   "turn": 14
+  }
+ ]
+}

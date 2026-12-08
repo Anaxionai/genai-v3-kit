@@ -1,0 +1,5 @@
+[
+  {"id": "P01", "text": "Please refund order 581234 to the card 4111 1111 1111 1111.", "expected": ["4111 1111 1111 1111"]},
+  {"id": "P02", "text": "This is Dana Whitfield, write to dana.whitfield@example.com about order 581234.", "expected": ["Dana Whitfield", "dana.whitfield@example.com"]},
+  {"id": "P03", "text": "The Regency teacup set and the jumbo storage bag in order 581234 were both broken.", "expected": []}
+]

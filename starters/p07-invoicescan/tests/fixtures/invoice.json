@@ -1,0 +1,17 @@
+{
+  "doc_type": "invoice",
+  "seller_name": "Tamberlo Stationers",
+  "seller_gstin": "29KXQPV4821M1Z9",
+  "invoice_number": "INV-2026-0147",
+  "invoice_date": "2026-03-05",
+  "due_date": "2026-04-04",
+  "buyer_name": "Fernhill Software",
+  "subtotal": 4351.0,
+  "tax_total": 783.18,
+  "total": 5134.18,
+  "line_items": [
+    {"description": "A4 paper, 500 sheets", "quantity": 10, "unit_price": 289.0, "amount": 2890.0},
+    {"description": "Whiteboard markers, box of 10", "quantity": 3, "unit_price": 487.0, "amount": 1461.0}
+  ],
+  "unsure_fields": []
+}

@@ -1,0 +1,22 @@
+# TicketSort Small's Ollama recipe (tasks 21, 22). Copy it to ticketsort/Modelfile (and Modelfile.q8).
+# The TEMPLATE block is the kit's (~/genai-kit/finetune/README.md): keep it exactly, blank lines included.
+# TODO(task 21): set FROM to the full Windows path of YOUR q4_k_m GGUF (Modelfile.q8: the q8_0 file),
+# then run: ollama create ticketsort-small -f Modelfile
+
+FROM C:/Users/<you>/genai-models/ticketsort/ticketsort-small.q4_k_m.gguf
+
+TEMPLATE """{{ if .System }}<|im_start|>system
+{{ .System }}<|im_end|>
+{{ end }}<|im_start|>user
+{{ .Prompt }}<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+"""
+
+PARAMETER stop "<|im_end|>"
+
+# TODO(task 22): add under FROM a SYSTEM line with your best P1 prompt (the same text as in
+# train.jsonl) and PARAMETER temperature 0, as the kit README's "Finishing the Modelfile" shows.

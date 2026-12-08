@@ -1,0 +1,13 @@
+# DocAnswer's checks on every pull request (task 14).
+#
+# GitHub runs only the copy at the repository root (.github/workflows/docanswer-checks.yml);
+# AxReview reads only this copy. Keep the two identical.
+#
+# TODO(task 14): write the workflow here, like uv's "Syncing and running" example:
+#   - name: docanswer-checks, and on: pull_request;
+#   - defaults: run: working-directory: <this task's docanswer/ path from the repository root,
+#     as `git rev-parse --show-prefix` prints it inside docanswer/>;
+#   - one job, checks, on runs-on: ubuntu-latest, whose first steps use actions/checkout and
+#     astral-sh/setup-uv (versions in the kit's VERSIONS.md);
+#   - four run steps: uv sync --locked, uv run ruff check ., uv run ruff format --check .,
+#     uv run python -m pytest -q. The tests use fakes, so no key is needed.

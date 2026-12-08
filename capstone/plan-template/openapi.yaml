@@ -1,0 +1,298 @@
+# OpenAPI skeleton for your capstone API contract (CP1 task 10), for Guided students.
+# 1. Copy it:  mkdir -p capstone/api && cp ~/genai-kit/capstone/plan-template/openapi.yaml capstone/api/openapi.yaml
+# 2. Change the title and the description.
+# 3. Keep POST /token: it is the sign-in you built for DocAnswer in P11 (OAuth2PasswordRequestForm, a JWT back).
+# 4. Replace the example /ask, /ask/stream and /reviews paths with one path for each story that needs the server.
+#    End every summary with its story IDs, such as "Ask a question (S03, S04)".
+# 5. Keep a trace_id in every answer schema, and refused or needs_review where the product can say no or ask a person.
+# 6. Check it, in capstone/:  uvx openapi-spec-validator api/openapi.yaml   (it prints "api/openapi.yaml: OK")
+openapi: 3.1.0
+info:
+  title: Your product API
+  version: 0.1.0
+  description: Replace this line with one sentence on what your API does and for whom.
+servers:
+  - url: http://localhost:8000
+    description: The API running on your laptop
+tags:
+  - name: auth
+    description: Sign-in, reused from DocAnswer (P11)
+  - name: answers
+    description: The model-backed feature. Replace it with your own.
+  - name: reviews
+    description: Work a person must confirm. Keep it only if your hard rule needs a person.
+paths:
+  /token:
+    post:
+      tags: [auth]
+      operationId: signIn
+      summary: Sign in and get an access token (S01)
+      requestBody:
+        required: true
+        content:
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/SignInForm'
+      responses:
+        '200':
+          description: Signed in
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/TokenOut'
+        '401':
+          $ref: '#/components/responses/Unauthorised'
+        '422':
+          $ref: '#/components/responses/Invalid'
+  /ask:
+    post:
+      tags: [answers]
+      operationId: ask
+      summary: Ask a question and get a checked answer (S02, S03)
+      security:
+        - bearerAuth: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/AskIn'
+      responses:
+        '200':
+          description: The answer, after the hard-rule check
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/AnswerOut'
+        '401':
+          $ref: '#/components/responses/Unauthorised'
+        '403':
+          $ref: '#/components/responses/Forbidden'
+        '422':
+          $ref: '#/components/responses/Invalid'
+        '429':
+          $ref: '#/components/responses/TooManyRequests'
+        '503':
+          $ref: '#/components/responses/NoModel'
+  /ask/stream:
+    get:
+      tags: [answers]
+      operationId: askStream
+      summary: Ask a question and stream the answer as it arrives (S02)
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: q
+          in: query
+          required: true
+          description: The question
+          schema:
+            type: string
+            minLength: 1
+            maxLength: 2000
+      responses:
+        '200':
+          description: Server-sent events. The events are "sources", then "delta" (repeated), then "done" with the full AnswerOut.
+          content:
+            text/event-stream:
+              schema:
+                type: string
+        '401':
+          $ref: '#/components/responses/Unauthorised'
+        '422':
+          $ref: '#/components/responses/Invalid'
+        '429':
+          $ref: '#/components/responses/TooManyRequests'
+        '503':
+          $ref: '#/components/responses/NoModel'
+  /reviews:
+    get:
+      tags: [reviews]
+      operationId: listReviews
+      summary: List the items waiting for a person (S05)
+      security:
+        - bearerAuth: []
+      responses:
+        '200':
+          description: The waiting items, oldest first
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/ReviewOut'
+        '401':
+          $ref: '#/components/responses/Unauthorised'
+        '403':
+          $ref: '#/components/responses/Forbidden'
+  /reviews/{review_id}/decision:
+    parameters:
+      - name: review_id
+        in: path
+        required: true
+        schema:
+          type: string
+    post:
+      tags: [reviews]
+      operationId: decideReview
+      summary: Approve or reject one waiting item (S05, S06)
+      security:
+        - bearerAuth: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/DecisionIn'
+      responses:
+        '200':
+          description: The decision was recorded with the reviewer's name
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ReviewOut'
+        '401':
+          $ref: '#/components/responses/Unauthorised'
+        '403':
+          $ref: '#/components/responses/Forbidden'
+        '404':
+          $ref: '#/components/responses/NotFound'
+        '422':
+          $ref: '#/components/responses/Invalid'
+components:
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+      bearerFormat: JWT
+  schemas:
+    SignInForm:
+      type: object
+      required: [username, password]
+      properties:
+        username:
+          type: string
+        password:
+          type: string
+          format: password
+    TokenOut:
+      type: object
+      required: [access_token, token_type]
+      properties:
+        access_token:
+          type: string
+        token_type:
+          type: string
+          enum: [bearer]
+    AskIn:
+      type: object
+      required: [question]
+      properties:
+        question:
+          type: string
+          minLength: 1
+          maxLength: 2000
+    Source:
+      type: object
+      required: [id]
+      properties:
+        id:
+          type: string
+          description: The passage, line or record the answer used, such as SSP-006 or L014
+        title:
+          type: string
+    AnswerOut:
+      type: object
+      required: [answer, sources, refused, needs_review, trace_id]
+      properties:
+        answer:
+          type: string
+        sources:
+          type: array
+          items:
+            $ref: '#/components/schemas/Source'
+        refused:
+          type: boolean
+          description: True when the product says no, for example out of scope
+        needs_review:
+          type: boolean
+          description: True when a person must confirm before anything happens
+        trace_id:
+          type: string
+          description: The trace of this request in Phoenix, so a complaint leads to the trace
+    DecisionIn:
+      type: object
+      required: [decision]
+      properties:
+        decision:
+          type: string
+          enum: [approve, reject]
+        note:
+          type: string
+          maxLength: 500
+    ReviewOut:
+      type: object
+      required: [review_id, status, reason, trace_id]
+      properties:
+        review_id:
+          type: string
+        status:
+          type: string
+          enum: [waiting, approved, rejected]
+        reason:
+          type: string
+          description: Why the item needs a person, such as the check that failed
+        decided_by:
+          type: [string, 'null']
+        trace_id:
+          type: string
+    Problem:
+      type: object
+      required: [detail]
+      properties:
+        detail:
+          type: string
+        trace_id:
+          type: string
+  responses:
+    Unauthorised:
+      description: Not signed in, or the token is missing, forged or expired
+      content:
+        application/json:
+          schema:
+            $ref: '#/components/schemas/Problem'
+    Forbidden:
+      description: Signed in, but this role may not do this
+      content:
+        application/json:
+          schema:
+            $ref: '#/components/schemas/Problem'
+    NotFound:
+      description: No such item, or not yours
+      content:
+        application/json:
+          schema:
+            $ref: '#/components/schemas/Problem'
+    Invalid:
+      description: The request is not valid (FastAPI's 422)
+      content:
+        application/json:
+          schema:
+            $ref: '#/components/schemas/Problem'
+    TooManyRequests:
+      description: Over a rate limit, yours or the model provider's
+      headers:
+        Retry-After:
+          description: Seconds to wait before trying again
+          schema:
+            type: integer
+      content:
+        application/json:
+          schema:
+            $ref: '#/components/schemas/Problem'
+    NoModel:
+      description: No model route answered (cloud and local both failed)
+      content:
+        application/json:
+          schema:
+            $ref: '#/components/schemas/Problem'

@@ -1,0 +1,151 @@
+{
+ "call_id": "call-18",
+ "title": "A yoga mat came instead of a bedsheet set",
+ "category": "damaged_or_wrong",
+ "urgency": "medium",
+ "noise": false,
+ "traps": [
+  "the wrong item and the right item named",
+  "a delivery and collection on the 3rd"
+ ],
+ "turns": [
+  {
+   "n": 1,
+   "speaker": "agent",
+   "text": "Thanks for calling customer support, this is Jordan."
+  },
+  {
+   "n": 2,
+   "speaker": "caller",
+   "text": "Hi Jordan. I've received the wrong item. I ordered a cotton bedsheet set, and a yoga mat turned up instead."
+  },
+  {
+   "n": 3,
+   "speaker": "agent",
+   "text": "Oh, I'm sorry about that. Can I have the order number, please?"
+  },
+  {
+   "n": 4,
+   "speaker": "caller",
+   "text": "It's 26681."
+  },
+  {
+   "n": 5,
+   "speaker": "agent",
+   "text": "Thank you."
+  },
+  {
+   "n": 6,
+   "speaker": "agent",
+   "text": "Yes, the order says a cotton bedsheet set, double size, in white, 1,899 rupees. And the label on your parcel, does it have the same order number?",
+   "pause_before": 2.2
+  },
+  {
+   "n": 7,
+   "speaker": "caller",
+   "text": "Yes, 26681 on the label. But inside it's a purple yoga mat."
+  },
+  {
+   "n": 8,
+   "speaker": "agent",
+   "text": "Then it was packed wrong at our warehouse. I'm sorry. I'll send the bedsheet set out today, and it should reach you on Thursday the 3rd."
+  },
+  {
+   "n": 9,
+   "speaker": "caller",
+   "text": "Thursday's fine. What about the mat?"
+  },
+  {
+   "n": 10,
+   "speaker": "agent",
+   "text": "The courier who brings the bedsheets will collect the mat at the same time. Could you keep it in its wrapping until then?"
+  },
+  {
+   "n": 11,
+   "speaker": "caller",
+   "text": "Yes, I haven't opened it. It's still in the plastic."
+  },
+  {
+   "n": 12,
+   "speaker": "agent",
+   "text": "Perfect. You don't need a label. The driver will have it."
+  },
+  {
+   "n": 13,
+   "speaker": "caller",
+   "text": "Okay. And will I be charged again for the bedsheets?"
+  },
+  {
+   "n": 14,
+   "speaker": "agent",
+   "text": "No, nothing. It's the same order. The only thing that changes is what's in the parcel."
+  },
+  {
+   "n": 15,
+   "speaker": "caller",
+   "text": "Good. Just checking, it's the double size, not the single?"
+  },
+  {
+   "n": 16,
+   "speaker": "agent",
+   "text": "Yes, the double size in white, as you ordered. I've added a note to the order so the warehouse checks it twice."
+  },
+  {
+   "n": 17,
+   "speaker": "caller",
+   "text": "Thank you. This is the second time an order of mine has come wrong, though."
+  },
+  {
+   "n": 18,
+   "speaker": "agent",
+   "text": "I'm sorry to hear that. I've added that to your account notes as well, so our quality team sees it."
+  },
+  {
+   "n": 19,
+   "speaker": "caller",
+   "text": "Okay. Thanks for being quick about it."
+  },
+  {
+   "n": 20,
+   "speaker": "agent",
+   "text": "Of course. You'll get an email with Thursday's delivery details shortly."
+  },
+  {
+   "n": 21,
+   "speaker": "caller",
+   "text": "Great. Will the driver need me to sign for it?"
+  },
+  {
+   "n": 22,
+   "speaker": "agent",
+   "text": "No signature is needed, but because the driver is collecting the mat, someone has to be in to hand it over."
+  },
+  {
+   "n": 23,
+   "speaker": "caller",
+   "text": "Okay. My partner is home on Thursday, so that's fine. Do they need anything from me?"
+  },
+  {
+   "n": 24,
+   "speaker": "agent",
+   "text": "Just the mat. The driver will check the order number on the mat's label, 26681, and that's it."
+  },
+  {
+   "n": 25,
+   "speaker": "caller",
+   "text": "Easy. Great. Bye."
+  }
+ ],
+ "actions": [
+  {
+   "text": "Send the white double cotton bedsheet set today, to arrive on Thursday the 3rd",
+   "owner": "agent",
+   "turn": 8
+  },
+  {
+   "text": "Keep the yoga mat in its wrapping for the courier to collect on the 3rd",
+   "owner": "caller",
+   "turn": 10
+  }
+ ]
+}

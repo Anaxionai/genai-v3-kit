@@ -1,0 +1,152 @@
+{
+ "call_id": "call-04",
+ "title": "A blender jar that arrived cracked",
+ "category": "damaged_or_wrong",
+ "urgency": "medium",
+ "noise": true,
+ "traps": [
+  "light background noise",
+  "a pickup date",
+  "actions for both sides"
+ ],
+ "turns": [
+  {
+   "n": 1,
+   "speaker": "agent",
+   "text": "Customer support, this is Casey. How can I help?"
+  },
+  {
+   "n": 2,
+   "speaker": "caller",
+   "text": "Hello. Sorry, I'm calling from the car park, it's a bit noisy. I got a blender yesterday and the glass jar is cracked down one side."
+  },
+  {
+   "n": 3,
+   "speaker": "agent",
+   "text": "Oh no, I'm sorry. Is the crack something you noticed when you opened the box?"
+  },
+  {
+   "n": 4,
+   "speaker": "caller",
+   "text": "Yes, straight away. The box looked fine on the outside, but the jar was cracked when I took it out. I haven't used it."
+  },
+  {
+   "n": 5,
+   "speaker": "agent",
+   "text": "Thank you for checking that before using it. Can I have the order number?"
+  },
+  {
+   "n": 6,
+   "speaker": "caller",
+   "text": "It's 29573."
+  },
+  {
+   "n": 7,
+   "speaker": "agent",
+   "text": "Thanks. And would you like a replacement or your money back?"
+  },
+  {
+   "n": 8,
+   "speaker": "caller",
+   "text": "A replacement, please. I still want the blender."
+  },
+  {
+   "n": 9,
+   "speaker": "agent",
+   "text": "Of course. Let me see what we have in stock."
+  },
+  {
+   "n": 10,
+   "speaker": "agent",
+   "text": "Good news, we have the same model in stock. I'll send a new blender today, and it should arrive on the 2nd.",
+   "pause_before": 2.0
+  },
+  {
+   "n": 11,
+   "speaker": "caller",
+   "text": "The 2nd of December? That's fine."
+  },
+  {
+   "n": 12,
+   "speaker": "agent",
+   "text": "Yes, Wednesday the 2nd. The courier will collect the damaged one on the same day when they deliver the new one, so you don't need to go anywhere."
+  },
+  {
+   "n": 13,
+   "speaker": "caller",
+   "text": "Do I need to pack it in a special way?"
+  },
+  {
+   "n": 14,
+   "speaker": "agent",
+   "text": "Please put it back in its original box with all the parts and keep it ready by the door. You don't need to print a label, the courier will bring one."
+  },
+  {
+   "n": 15,
+   "speaker": "caller",
+   "text": "Okay. I've still got the box. What about the photos, do you need any?"
+  },
+  {
+   "n": 16,
+   "speaker": "agent",
+   "text": "It helps us claim from the delivery company. If you can email two photos of the crack, that would be great, but your replacement doesn't depend on it."
+  },
+  {
+   "n": 17,
+   "speaker": "caller",
+   "text": "Sure, I'll take a couple tonight."
+  },
+  {
+   "n": 18,
+   "speaker": "agent",
+   "text": "Thank you. You'll get a confirmation email in the next hour with the new delivery date and the address for the photos."
+  },
+  {
+   "n": 19,
+   "speaker": "caller",
+   "text": "Okay. Sorry, can you say that again? A lorry just went past."
+  },
+  {
+   "n": 20,
+   "speaker": "agent",
+   "text": "Of course. A confirmation email in the next hour, with the delivery date, Wednesday the 2nd, and the address for the photos."
+  },
+  {
+   "n": 21,
+   "speaker": "caller",
+   "text": "Got it, thanks. And the new one, will it come in a stronger box? I'd hate for this to happen twice."
+  },
+  {
+   "n": 22,
+   "speaker": "agent",
+   "text": "I've added a note to the order asking the warehouse to pack it with extra padding around the jar."
+  },
+  {
+   "n": 23,
+   "speaker": "caller",
+   "text": "Great. Thanks, Casey."
+  },
+  {
+   "n": 24,
+   "speaker": "agent",
+   "text": "You're welcome. Sorry again about the jar."
+  }
+ ],
+ "actions": [
+  {
+   "text": "Send a replacement blender today, to arrive on the 2nd",
+   "owner": "agent",
+   "turn": 10
+  },
+  {
+   "text": "Pack the damaged blender in its original box with all parts for the courier to collect on the 2nd",
+   "owner": "caller",
+   "turn": 14
+  },
+  {
+   "text": "Email two photos of the crack",
+   "owner": "caller",
+   "turn": 16
+  }
+ ]
+}

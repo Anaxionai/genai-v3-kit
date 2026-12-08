@@ -1,0 +1,181 @@
+{
+ "call_id": "call-25",
+ "title": "A refund that is 250 rupees short",
+ "category": "refund",
+ "urgency": "medium",
+ "noise": false,
+ "traps": [
+  "three amounts spoken aloud (1,350, 1,100 and 250 rupees)",
+  "the agent agrees after checking the reason"
+ ],
+ "turns": [
+  {
+   "n": 1,
+   "speaker": "agent",
+   "text": "Thanks for calling customer support, this is Robin."
+  },
+  {
+   "n": 2,
+   "speaker": "caller",
+   "text": "Hi Robin. I returned a hair dryer last week, and I've got the refund, but it's less than I paid."
+  },
+  {
+   "n": 3,
+   "speaker": "agent",
+   "text": "I'm sorry about that. Let's check it. What's the order number?"
+  },
+  {
+   "n": 4,
+   "speaker": "caller",
+   "text": "63904."
+  },
+  {
+   "n": 5,
+   "speaker": "agent",
+   "text": "Thank you."
+  },
+  {
+   "n": 6,
+   "speaker": "agent",
+   "text": "I can see the order. You paid 1,350 rupees in total. That's 1,100 rupees for the hair dryer, and 250 rupees for delivery. The refund we sent was 1,100 rupees.",
+   "pause_before": 2.4
+  },
+  {
+   "n": 7,
+   "speaker": "caller",
+   "text": "Exactly. So where's the other 250?"
+  },
+  {
+   "n": 8,
+   "speaker": "agent",
+   "text": "When an item is returned because the customer changed their mind, we don't refund the delivery charge. But I'd like to check the reason on your return."
+  },
+  {
+   "n": 9,
+   "speaker": "caller",
+   "text": "I didn't change my mind. It stopped working after two days. It got very hot and then it just cut out."
+  },
+  {
+   "n": 10,
+   "speaker": "agent",
+   "text": "Thank you. Yes, your return note says the hair dryer was faulty, and our warehouse confirmed the fault. So the delivery charge should have been refunded too. That's our mistake."
+  },
+  {
+   "n": 11,
+   "speaker": "caller",
+   "text": "Okay. So you'll send it?"
+  },
+  {
+   "n": 12,
+   "speaker": "agent",
+   "text": "Yes. I'm refunding the 250 rupees to your card now."
+  },
+  {
+   "n": 13,
+   "speaker": "caller",
+   "text": "Thank you. How long will it take?"
+  },
+  {
+   "n": 14,
+   "speaker": "agent",
+   "text": "Usually three to five working days, the same as the first refund."
+  },
+  {
+   "n": 15,
+   "speaker": "caller",
+   "text": "Okay. Can I have something showing all the amounts? I want to check it against my statement."
+  },
+  {
+   "n": 16,
+   "speaker": "agent",
+   "text": "Of course. I'll email you a breakdown today: 1,100 rupees for the hair dryer, already refunded, and 250 rupees for delivery, refunded today. 1,350 rupees in total."
+  },
+  {
+   "n": 17,
+   "speaker": "caller",
+   "text": "That's perfect."
+  },
+  {
+   "n": 18,
+   "speaker": "agent",
+   "text": "Did you want a replacement hair dryer as well, or just the refund?"
+  },
+  {
+   "n": 19,
+   "speaker": "caller",
+   "text": "Just the refund, thanks. I've bought a different one since."
+  },
+  {
+   "n": 20,
+   "speaker": "agent",
+   "text": "No problem. Can I ask, did you post the hair dryer back yourself, or did a courier collect it?"
+  },
+  {
+   "n": 21,
+   "speaker": "caller",
+   "text": "I took it to the post office. It cost me 90 rupees."
+  },
+  {
+   "n": 22,
+   "speaker": "agent",
+   "text": "When an item is faulty, we pay for the return. Do you still have the receipt from the post office?"
+  },
+  {
+   "n": 23,
+   "speaker": "caller",
+   "text": "I think so, it's in my bag somewhere."
+  },
+  {
+   "n": 24,
+   "speaker": "agent",
+   "text": "If you reply to my email with a photo of it, I'll refund the 90 rupees as well."
+  },
+  {
+   "n": 25,
+   "speaker": "caller",
+   "text": "Oh, that's kind. I'll do that tonight."
+  },
+  {
+   "n": 26,
+   "speaker": "agent",
+   "text": "Again, I'm sorry for the short refund."
+  },
+  {
+   "n": 27,
+   "speaker": "caller",
+   "text": "That's alright. Thanks for sorting it out so quickly."
+  },
+  {
+   "n": 28,
+   "speaker": "agent",
+   "text": "You're welcome. Is there anything else?"
+  },
+  {
+   "n": 29,
+   "speaker": "caller",
+   "text": "No, that's all. Bye."
+  },
+  {
+   "n": 30,
+   "speaker": "agent",
+   "text": "Bye now."
+  }
+ ],
+ "actions": [
+  {
+   "text": "Refund the 250 rupees delivery charge to the caller's card",
+   "owner": "agent",
+   "turn": 12
+  },
+  {
+   "text": "Email the caller a breakdown of the refunds, 1,350 rupees in total",
+   "owner": "agent",
+   "turn": 16
+  },
+  {
+   "text": "Reply to the email with a photo of the post office receipt, so the 90 rupees postage can be refunded",
+   "owner": "caller",
+   "turn": 24
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "call_id": "call-01",
+ "title": "Tracking has not moved for a desk lamp",
+ "category": "delivery",
+ "urgency": "low",
+ "noise": false,
+ "traps": [
+  "short and clean",
+  "order number spoken digit by digit"
+ ],
+ "turns": [
+  {
+   "n": 1,
+   "speaker": "agent",
+   "text": "Thanks for calling customer support, you're speaking with Sam. How can I help you today?"
+  },
+  {
+   "n": 2,
+   "speaker": "caller",
+   "text": "Hi Sam. I ordered a desk lamp last week and the tracking page hasn't changed for three days. It still says it left the warehouse."
+  },
+  {
+   "n": 3,
+   "speaker": "agent",
+   "text": "I'm sorry about that. Could I have the order number, please?"
+  },
+  {
+   "n": 4,
+   "speaker": "caller",
+   "text": "Yes, it's 38104."
+  },
+  {
+   "n": 5,
+   "speaker": "agent",
+   "text": "Thank you. Let me have a look."
+  },
+  {
+   "n": 6,
+   "speaker": "agent",
+   "text": "Okay, I can see it. The lamp left our warehouse on the 21st and went to the delivery company the same day. The expected delivery date is the 28th, so it isn't late yet.",
+   "pause_before": 2.2
+  },
+  {
+   "n": 7,
+   "speaker": "caller",
+   "text": "Right. It's not urgent, I just wanted to know that it's actually on its way. Last time I ordered something, it went to the wrong house, so I get a bit nervous when the tracking stops."
+  },
+  {
+   "n": 8,
+   "speaker": "agent",
+   "text": "That makes sense. The tracking sometimes stops updating while a parcel is between two depots, but three days is longer than I'd like."
+  },
+  {
+   "n": 9,
+   "speaker": "caller",
+   "text": "So what happens now?"
+  },
+  {
+   "n": 10,
+   "speaker": "agent",
+   "text": "I'll check with the delivery company today and send you an email with an update by tomorrow evening."
+  },
+  {
+   "n": 11,
+   "speaker": "caller",
+   "text": "That would be great, thank you."
+  },
+  {
+   "n": 12,
+   "speaker": "agent",
+   "text": "If it still hasn't arrived by the 28th, just reply to that email and we'll sort it out from there."
+  },
+  {
+   "n": 13,
+   "speaker": "caller",
+   "text": "Okay, I'll do that. Can I ask one more thing? Does the lamp need batteries, or does it plug in?"
+  },
+  {
+   "n": 14,
+   "speaker": "agent",
+   "text": "It plugs in. The cable is about one and a half metres long, and the bulb is already fitted, so it's ready to use."
+  },
+  {
+   "n": 15,
+   "speaker": "caller",
+   "text": "Good. It's for my desk at home, so that's fine. Is there anything else you need from me?"
+  },
+  {
+   "n": 16,
+   "speaker": "agent",
+   "text": "No, that's everything. Your email address is the one on the account, so you'll get the update there. So, just to recap, I'll email you by tomorrow evening, and the expected delivery date is still the 28th."
+  },
+  {
+   "n": 17,
+   "speaker": "caller",
+   "text": "Perfect. Thanks for your help, Sam."
+  },
+  {
+   "n": 18,
+   "speaker": "agent",
+   "text": "You're welcome. Have a good day."
+  }
+ ],
+ "actions": [
+  {
+   "text": "Check with the delivery company and email the caller an update by tomorrow evening",
+   "owner": "agent",
+   "turn": 10
+  }
+ ]
+}

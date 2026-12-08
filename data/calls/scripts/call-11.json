@@ -1,0 +1,162 @@
+{
+ "call_id": "call-11",
+ "title": "A parcel marked as delivered that never came",
+ "category": "delivery",
+ "urgency": "high",
+ "noise": true,
+ "traps": [
+  "light background noise",
+  "a call-back day",
+  "three actions on two sides"
+ ],
+ "turns": [
+  {
+   "n": 1,
+   "speaker": "agent",
+   "text": "Customer support, this is Morgan speaking. How can I help?"
+  },
+  {
+   "n": 2,
+   "speaker": "caller",
+   "text": "Hi Morgan. Sorry about the noise, I'm at a bus stop. The tracking says my parcel was delivered yesterday afternoon, but I've got nothing. I was at home all afternoon."
+  },
+  {
+   "n": 3,
+   "speaker": "agent",
+   "text": "I'm sorry, that's worrying. Let's look into it. Could you give me the order number?"
+  },
+  {
+   "n": 4,
+   "speaker": "caller",
+   "text": "Yes, it's 85126. It's an air fryer."
+  },
+  {
+   "n": 5,
+   "speaker": "agent",
+   "text": "Thank you. One moment."
+  },
+  {
+   "n": 6,
+   "speaker": "agent",
+   "text": "Okay. The delivery company marked it as delivered at ten past three yesterday, and there's a photo. The photo shows a parcel in front of a blue door. Is that your door?",
+   "pause_before": 2.4
+  },
+  {
+   "n": 7,
+   "speaker": "caller",
+   "text": "No. My door is white. That's not my house at all."
+  },
+  {
+   "n": 8,
+   "speaker": "agent",
+   "text": "Right, so it looks like it went to the wrong address. I'm sorry. The air fryer was 6,499 rupees, so I want to make sure we get this sorted properly."
+  },
+  {
+   "n": 9,
+   "speaker": "caller",
+   "text": "Thank you. I really need it, my old one broke last week and I've got family coming on the weekend."
+  },
+  {
+   "n": 10,
+   "speaker": "agent",
+   "text": "Understood. Here's what I'll do. I'm opening a claim with the delivery company now, with the photo, so they can ask the driver where he left it."
+  },
+  {
+   "n": 11,
+   "speaker": "caller",
+   "text": "Okay. How long does that take?"
+  },
+  {
+   "n": 12,
+   "speaker": "agent",
+   "text": "They usually answer within two working days. I'll call you back by Thursday the 3rd with what they've found, whatever the answer is."
+  },
+  {
+   "n": 13,
+   "speaker": "caller",
+   "text": "Thursday the 3rd. And if they can't find it?"
+  },
+  {
+   "n": 14,
+   "speaker": "agent",
+   "text": "If it isn't found by Thursday, I'll send you a new air fryer at no cost, the same day. You won't have to pay twice."
+  },
+  {
+   "n": 15,
+   "speaker": "caller",
+   "text": "That's good to hear."
+  },
+  {
+   "n": 16,
+   "speaker": "agent",
+   "text": "In the meantime, it would really help if you could ask your neighbours, especially anyone with a blue door nearby. Parcels often turn up a few doors away."
+  },
+  {
+   "n": 17,
+   "speaker": "caller",
+   "text": "There is a house with a blue door a bit further down the road, actually. I'll knock tonight."
+  },
+  {
+   "n": 18,
+   "speaker": "agent",
+   "text": "That would be great. If you find it, just reply to the email I'll send you after this call, and I'll close the claim."
+  },
+  {
+   "n": 19,
+   "speaker": "caller",
+   "text": "And if I don't find it, I just wait for your call?"
+  },
+  {
+   "n": 20,
+   "speaker": "agent",
+   "text": "Yes, you don't need to do anything else. I'll call you by Thursday either way."
+  },
+  {
+   "n": 21,
+   "speaker": "caller",
+   "text": "Sorry, the bus is coming. Which number will you call me on?"
+  },
+  {
+   "n": 22,
+   "speaker": "agent",
+   "text": "The mobile number on your account, the one you're calling from now."
+  },
+  {
+   "n": 23,
+   "speaker": "caller",
+   "text": "Okay, good. And the family visit is on Saturday, so if you send a new one on Thursday, will it get here in time?"
+  },
+  {
+   "n": 24,
+   "speaker": "agent",
+   "text": "Yes. If it comes to that, I'll send it by express on Thursday, and it would arrive on Friday the 4th."
+  },
+  {
+   "n": 25,
+   "speaker": "caller",
+   "text": "Okay. Thanks, Morgan."
+  },
+  {
+   "n": 26,
+   "speaker": "agent",
+   "text": "You're welcome. I hope it turns up tonight."
+  }
+ ],
+ "actions": [
+  {
+   "text": "Open a claim with the delivery company for order 85126, with the delivery photo",
+   "owner": "agent",
+   "turn": 10
+  },
+  {
+   "text": "Call the caller back by Thursday the 3rd with the result, and send a new air fryer the same day if the parcel is not found",
+   "owner": "agent",
+   "turn": 12
+  },
+  {
+   "text": "Ask the neighbours, especially the house with a blue door, whether they took in the parcel",
+   "owner": "caller",
+   "turn": 16
+  }
+ ]
+}

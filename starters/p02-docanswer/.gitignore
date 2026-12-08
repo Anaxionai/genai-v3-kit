@@ -1,0 +1,19 @@
+# Secrets: your key lives in .env and is never committed. Commit .env.example instead.
+.env
+
+# Made by uv and Python. uv.lock is committed; these are not.
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+
+# Data and large files stay out of Git. The handbook stays in the kit (HANDBOOK_DIR) and the
+# Chroma index lives in CHROMA_DIR, outside your task folders.
+data/
+cache/
+chroma/
+models/
+*.gguf
+*.safetensors
+
+# sources.csv and results/ are NOT ignored: they are your evidence.

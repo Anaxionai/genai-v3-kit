@@ -1,0 +1,162 @@
+{
+ "call_id": "call-24",
+ "title": "Return one item from an order of two",
+ "category": "return",
+ "urgency": "low",
+ "noise": false,
+ "traps": [
+  "one item kept and one returned",
+  "a pickup on Thursday the 3rd",
+  "refund after a check"
+ ],
+ "turns": [
+  {
+   "n": 1,
+   "speaker": "agent",
+   "text": "Customer support, you're speaking with Sam."
+  },
+  {
+   "n": 2,
+   "speaker": "caller",
+   "text": "Hi Sam. I'd like to return part of an order. I bought a table fan and a ceramic mug set, and I only want to send back the fan."
+  },
+  {
+   "n": 3,
+   "speaker": "agent",
+   "text": "Sure. What's the order number?"
+  },
+  {
+   "n": 4,
+   "speaker": "caller",
+   "text": "48190."
+  },
+  {
+   "n": 5,
+   "speaker": "agent",
+   "text": "Thank you."
+  },
+  {
+   "n": 6,
+   "speaker": "agent",
+   "text": "I can see both items. The table fan was 1,650 rupees and the mug set 899 rupees. You'd like to keep the mugs and return the fan. Is there a problem with the fan?",
+   "pause_before": 2.0
+  },
+  {
+   "n": 7,
+   "speaker": "caller",
+   "text": "Not really. It's just much louder than I expected. I wanted it for the bedroom, and it keeps me awake."
+  },
+  {
+   "n": 8,
+   "speaker": "agent",
+   "text": "That's fair. It arrived on the 22nd, so you're well inside the 30 days. Would you like a courier to collect it?"
+  },
+  {
+   "n": 9,
+   "speaker": "caller",
+   "text": "Yes, please. I don't have a car, and it's quite a big box."
+  },
+  {
+   "n": 10,
+   "speaker": "agent",
+   "text": "Of course. The first collection day I have is Thursday the 3rd, between ten and four. Does that suit you?"
+  },
+  {
+   "n": 11,
+   "speaker": "caller",
+   "text": "Thursday's fine. I work from home."
+  },
+  {
+   "n": 12,
+   "speaker": "agent",
+   "text": "Then I've booked the collection for Thursday the 3rd."
+  },
+  {
+   "n": 13,
+   "speaker": "caller",
+   "text": "Do I need to use the original box?"
+  },
+  {
+   "n": 14,
+   "speaker": "agent",
+   "text": "If you still have it, yes, please. The fan needs to go back with its stand and the remote control."
+  },
+  {
+   "n": 15,
+   "speaker": "caller",
+   "text": "I have the box. The remote is still in its plastic."
+  },
+  {
+   "n": 16,
+   "speaker": "agent",
+   "text": "Perfect. Once the fan is back at our warehouse, we check it, and the refund of 1,650 rupees goes back to your card within two working days of the check."
+  },
+  {
+   "n": 17,
+   "speaker": "caller",
+   "text": "And the mugs? Do they affect anything?"
+  },
+  {
+   "n": 18,
+   "speaker": "agent",
+   "text": "No. The mugs stay with you, and nothing changes for them. The delivery charge was free on this order, so there's nothing to take off."
+  },
+  {
+   "n": 19,
+   "speaker": "caller",
+   "text": "Good. Is there a quieter fan you'd recommend?"
+  },
+  {
+   "n": 20,
+   "speaker": "agent",
+   "text": "The tower fan is about half as loud on its lowest setting. It's 2,400 rupees. I can't order it for you on this call, but it's on the website under fans."
+  },
+  {
+   "n": 21,
+   "speaker": "caller",
+   "text": "I'll have a look. Will I get an email about the collection?"
+  },
+  {
+   "n": 22,
+   "speaker": "agent",
+   "text": "Yes, a confirmation for Thursday the 3rd straight away, and a text on Thursday morning with a two-hour slot."
+  },
+  {
+   "n": 23,
+   "speaker": "caller",
+   "text": "Good. And if I'm not in when they come?"
+  },
+  {
+   "n": 24,
+   "speaker": "agent",
+   "text": "The courier will try again the next working day. If that's missed too, we'll call you to book another day."
+  },
+  {
+   "n": 25,
+   "speaker": "caller",
+   "text": "I'll be in. I'll have a look at the tower fan. Thanks, Sam."
+  },
+  {
+   "n": 26,
+   "speaker": "agent",
+   "text": "You're welcome. Have a good evening."
+  }
+ ],
+ "actions": [
+  {
+   "text": "Book a courier collection for the table fan on Thursday the 3rd, between ten and four",
+   "owner": "agent",
+   "turn": 12
+  },
+  {
+   "text": "Pack the fan in its original box with the stand and the remote control for the collection",
+   "owner": "caller",
+   "turn": 14
+  },
+  {
+   "text": "Refund 1,650 rupees to the caller's card within two working days of the warehouse check",
+   "owner": "agent",
+   "turn": 16
+  }
+ ]
+}

@@ -1,0 +1,165 @@
+{
+ "call_id": "call-08",
+ "title": "Return a hoodie that does not fit",
+ "category": "return",
+ "urgency": "low",
+ "noise": false,
+ "traps": [
+  "return window and a drop-off date spoken aloud"
+ ],
+ "turns": [
+  {
+   "n": 1,
+   "speaker": "agent",
+   "text": "Hello, customer support, this is Sam speaking."
+  },
+  {
+   "n": 2,
+   "speaker": "caller",
+   "text": "Hi Sam. I'd like to send back a hoodie. It's too small, and I'd rather have the money back than a bigger one."
+  },
+  {
+   "n": 3,
+   "speaker": "agent",
+   "text": "No problem. When did it arrive?"
+  },
+  {
+   "n": 4,
+   "speaker": "caller",
+   "text": "About a week ago, on the 19th I think."
+  },
+  {
+   "n": 5,
+   "speaker": "agent",
+   "text": "That's well within our 30-day return window. Can I have the order number?"
+  },
+  {
+   "n": 6,
+   "speaker": "caller",
+   "text": "Sure, it's 73016."
+  },
+  {
+   "n": 7,
+   "speaker": "agent",
+   "text": "Thank you."
+  },
+  {
+   "n": 8,
+   "speaker": "agent",
+   "text": "Yes, I see it. A navy hoodie, size small, 1,150 rupees. Have you worn it at all?",
+   "pause_before": 1.9
+  },
+  {
+   "n": 9,
+   "speaker": "caller",
+   "text": "Only tried it on. The tags are still on."
+  },
+  {
+   "n": 10,
+   "speaker": "agent",
+   "text": "Perfect. Then it can go back for a full refund. Would you like a courier to collect it, or would you rather drop it off at a pickup point?"
+  },
+  {
+   "n": 11,
+   "speaker": "caller",
+   "text": "There's a pickup point at the shop next to my office, so I can drop it there. That's easier."
+  },
+  {
+   "n": 12,
+   "speaker": "agent",
+   "text": "Great. I'll email you a returns label now. You can show it on your phone at the pickup point, no printing needed."
+  },
+  {
+   "n": 13,
+   "speaker": "caller",
+   "text": "Okay. Is there a deadline?"
+  },
+  {
+   "n": 14,
+   "speaker": "agent",
+   "text": "The label is valid for 14 days, so please drop the parcel off by the 10th of December."
+  },
+  {
+   "n": 15,
+   "speaker": "caller",
+   "text": "The 10th, fine. I'll probably do it on Monday anyway."
+  },
+  {
+   "n": 16,
+   "speaker": "agent",
+   "text": "Once it reaches our warehouse, we check it and send the refund within two working days. Then your bank may take a few more days."
+  },
+  {
+   "n": 17,
+   "speaker": "caller",
+   "text": "And it goes back to my card?"
+  },
+  {
+   "n": 18,
+   "speaker": "agent",
+   "text": "Yes, to the card you paid with. The full 1,150 rupees, because the item was returned with tags."
+  },
+  {
+   "n": 19,
+   "speaker": "caller",
+   "text": "Lovely. Do I need to put anything in the parcel with it? A note or the receipt?"
+  },
+  {
+   "n": 20,
+   "speaker": "agent",
+   "text": "No, the label has everything we need. Just put the hoodie in any bag or box, and seal it well."
+  },
+  {
+   "n": 21,
+   "speaker": "caller",
+   "text": "Okay. And if I change my mind and want the bigger size after all, can I still do that?"
+  },
+  {
+   "n": 22,
+   "speaker": "agent",
+   "text": "Yes, until you drop it off. After that, it would be easier to order the large as a new order. The large is in stock at the moment."
+  },
+  {
+   "n": 23,
+   "speaker": "caller",
+   "text": "No, I think I'll just take the refund. It's a nice hoodie, but the colour wasn't really what I expected either."
+  },
+  {
+   "n": 24,
+   "speaker": "agent",
+   "text": "That's fine. Thank you for telling us. I'll add it to the product notes."
+  },
+  {
+   "n": 25,
+   "speaker": "caller",
+   "text": "Lovely. Thank you."
+  },
+  {
+   "n": 26,
+   "speaker": "agent",
+   "text": "You're welcome. Is there anything else?"
+  },
+  {
+   "n": 27,
+   "speaker": "caller",
+   "text": "No, that's all. Bye."
+  },
+  {
+   "n": 28,
+   "speaker": "agent",
+   "text": "Bye now."
+  }
+ ],
+ "actions": [
+  {
+   "text": "Email the caller a returns label for the hoodie",
+   "owner": "agent",
+   "turn": 12
+  },
+  {
+   "text": "Drop the parcel off at a pickup point by the 10th of December",
+   "owner": "caller",
+   "turn": 14
+  }
+ ]
+}

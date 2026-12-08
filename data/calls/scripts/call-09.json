@@ -1,0 +1,129 @@
+{
+ "call_id": "call-09",
+ "title": "Questions about a rain jacket before buying",
+ "category": "product_question",
+ "urgency": "low",
+ "noise": false,
+ "traps": [
+  "no action item (the caller only says they will think about it)",
+  "sizes and numbers spoken aloud"
+ ],
+ "turns": [
+  {
+   "n": 1,
+   "speaker": "agent",
+   "text": "Thanks for calling customer support, this is Casey. How can I help?"
+  },
+  {
+   "n": 2,
+   "speaker": "caller",
+   "text": "Hi Casey. I'm looking at one of your rain jackets on the website, and I've got a couple of questions before I buy it."
+  },
+  {
+   "n": 3,
+   "speaker": "agent",
+   "text": "Of course. Which jacket is it?"
+  },
+  {
+   "n": 4,
+   "speaker": "caller",
+   "text": "The green one, it's called the trail rain jacket. It's 2,499 rupees."
+  },
+  {
+   "n": 5,
+   "speaker": "agent",
+   "text": "Got it. What would you like to know?"
+  },
+  {
+   "n": 6,
+   "speaker": "caller",
+   "text": "First, the size. I normally wear a medium, but the size guide says a medium is for a chest of 96 to 101 centimetres. I'm about 100. Should I go up a size?"
+  },
+  {
+   "n": 7,
+   "speaker": "agent",
+   "text": "At 100 centimetres, a medium will fit, but it's quite a close fit. If you want to wear a thick jumper underneath, most people go for a large."
+  },
+  {
+   "n": 8,
+   "speaker": "caller",
+   "text": "That's what I was worried about. I'd wear it over a jumper in winter."
+  },
+  {
+   "n": 9,
+   "speaker": "agent",
+   "text": "Then I'd suggest the large. The sleeves are also about two centimetres longer on the large."
+  },
+  {
+   "n": 10,
+   "speaker": "caller",
+   "text": "Okay. Second question. Can I put it in the washing machine?"
+  },
+  {
+   "n": 11,
+   "speaker": "agent",
+   "text": "Yes, on a cool wash, 30 degrees, with no fabric softener. The softener stops the water running off the fabric. And it shouldn't go in a tumble dryer."
+  },
+  {
+   "n": 12,
+   "speaker": "caller",
+   "text": "Good to know. And is it really waterproof, or just showerproof?"
+  },
+  {
+   "n": 13,
+   "speaker": "agent",
+   "text": "It's fully waterproof. The seams are taped, and the product page gives a rating of 10,000 millimetres, which is good for heavy rain."
+  },
+  {
+   "n": 14,
+   "speaker": "caller",
+   "text": "That sounds fine. Last thing. Is the hood removable?"
+  },
+  {
+   "n": 15,
+   "speaker": "agent",
+   "text": "No, the hood is fixed, but it rolls into the collar when you don't need it."
+  },
+  {
+   "n": 16,
+   "speaker": "caller",
+   "text": "Okay. And does it have pockets inside? I always need somewhere for my phone."
+  },
+  {
+   "n": 17,
+   "speaker": "agent",
+   "text": "There's one zipped pocket inside on the left, big enough for a phone, and two outside pockets with zips."
+  },
+  {
+   "n": 18,
+   "speaker": "caller",
+   "text": "Good. What colours does the large come in?"
+  },
+  {
+   "n": 19,
+   "speaker": "agent",
+   "text": "Green, navy and black. All three are in stock in a large."
+  },
+  {
+   "n": 20,
+   "speaker": "caller",
+   "text": "Okay. That's everything, I think. I'll have a think about it and maybe order it at the weekend."
+  },
+  {
+   "n": 21,
+   "speaker": "agent",
+   "text": "Sounds good. The large is in stock now, so there's no rush."
+  },
+  {
+   "n": 22,
+   "speaker": "caller",
+   "text": "Great. Thanks for your help, Casey."
+  },
+  {
+   "n": 23,
+   "speaker": "agent",
+   "text": "You're welcome. Have a good day."
+  }
+ ],
+ "actions": []
+}

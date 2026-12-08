@@ -1,0 +1,25 @@
+[project]
+name = "docanswer"
+version = "0.1.0"
+description = "DocAnswer: answers staff questions from the company handbook, with citations."
+requires-python = ">=3.12"
+dependencies = [
+    "chromadb>=1.5.9",
+    "fastapi[standard]>=0.165.0",
+    "google-genai>=3.6.1",
+    "pydantic>=2.14.4",
+    "python-dotenv>=1.2.4",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.6",
+]
+
+[tool.pytest.ini_options]
+# The tests import load.py, chunk.py and the rest from this folder.
+pythonpath = ["."]
+testpaths = ["tests"]
+
+# TODO(task 14): add the two lines [tool.ruff.lint] and select = ["E4", "E7", "E9", "F"] here.

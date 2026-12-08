@@ -1,0 +1,156 @@
+{
+ "call_id": "call-23",
+ "title": "A bookshelf without its screws",
+ "category": "damaged_or_wrong",
+ "urgency": "low",
+ "noise": false,
+ "traps": [
+  "a part missing, not damage",
+  "amounts of parts spoken aloud"
+ ],
+ "turns": [
+  {
+   "n": 1,
+   "speaker": "agent",
+   "text": "Thanks for calling customer support, this is Casey."
+  },
+  {
+   "n": 2,
+   "speaker": "caller",
+   "text": "Hi Casey. I've just opened a bookshelf I ordered, and the bag of screws is missing. Everything else is there, but I can't put it together without them."
+  },
+  {
+   "n": 3,
+   "speaker": "agent",
+   "text": "Oh no, I'm sorry. That's annoying when you're ready to build it. Can I have the order number?"
+  },
+  {
+   "n": 4,
+   "speaker": "caller",
+   "text": "Yes, 34658."
+  },
+  {
+   "n": 5,
+   "speaker": "agent",
+   "text": "Thank you."
+  },
+  {
+   "n": 6,
+   "speaker": "agent",
+   "text": "I can see it. The five-shelf bookshelf in oak colour. The fixings pack for that model has 24 screws, eight wooden pegs, and a small tool. Is none of that in the box?",
+   "pause_before": 2.1
+  },
+  {
+   "n": 7,
+   "speaker": "caller",
+   "text": "There's the tool, and the instructions, but no screws and no pegs. I've checked every piece of packaging."
+  },
+  {
+   "n": 8,
+   "speaker": "agent",
+   "text": "Thank you for checking. I'll post the full fixings pack to you today, by standard post. It's small, so it fits through the letterbox."
+  },
+  {
+   "n": 9,
+   "speaker": "caller",
+   "text": "How long will that take?"
+  },
+  {
+   "n": 10,
+   "speaker": "agent",
+   "text": "Usually three to four working days, so it should arrive by Thursday the 3rd."
+  },
+  {
+   "n": 11,
+   "speaker": "caller",
+   "text": "Okay, that's fine. It's not urgent, it's just sitting in the hallway."
+  },
+  {
+   "n": 12,
+   "speaker": "agent",
+   "text": "In the meantime, I'd leave the panels flat in their box. They can bend if they're left standing against a wall."
+  },
+  {
+   "n": 13,
+   "speaker": "caller",
+   "text": "Good tip. They're lying on the floor at the moment."
+  },
+  {
+   "n": 14,
+   "speaker": "agent",
+   "text": "That's fine. Do you have the instructions with you?"
+  },
+  {
+   "n": 15,
+   "speaker": "caller",
+   "text": "Yes, they're here."
+  },
+  {
+   "n": 16,
+   "speaker": "agent",
+   "text": "There's also a short video of the assembly that people find easier than the paper instructions. I'll email you the link now, with the tracking for the fixings pack."
+  },
+  {
+   "n": 17,
+   "speaker": "caller",
+   "text": "That would help. How long does it take to build?"
+  },
+  {
+   "n": 18,
+   "speaker": "agent",
+   "text": "About an hour and a half with two people. It can be done alone, but the top shelf is easier with someone holding the side."
+  },
+  {
+   "n": 19,
+   "speaker": "caller",
+   "text": "I'll ask my neighbour, then. Do I need a drill?"
+  },
+  {
+   "n": 20,
+   "speaker": "agent",
+   "text": "No drill is needed. The tool in the box and a normal screwdriver are enough."
+  },
+  {
+   "n": 21,
+   "speaker": "caller",
+   "text": "Great. And will the screws in the new pack be the same size as in the instructions? The drawing shows two different lengths."
+  },
+  {
+   "n": 22,
+   "speaker": "agent",
+   "text": "Yes. The pack has 16 long screws for the sides and eight short ones for the back panel, exactly as the instructions show."
+  },
+  {
+   "n": 23,
+   "speaker": "caller",
+   "text": "Okay. And I don't need to send anything back?"
+  },
+  {
+   "n": 24,
+   "speaker": "agent",
+   "text": "No, nothing to send back. Keep the tool that came in the box. The new pack has its own tool as well, so you'll have a spare."
+  },
+  {
+   "n": 25,
+   "speaker": "caller",
+   "text": "Great. Thanks, Casey."
+  },
+  {
+   "n": 26,
+   "speaker": "agent",
+   "text": "You're welcome. Enjoy building it."
+  }
+ ],
+ "actions": [
+  {
+   "text": "Post the full fixings pack for the bookshelf today by standard post",
+   "owner": "agent",
+   "turn": 8
+  },
+  {
+   "text": "Email the caller the assembly video link and the tracking for the fixings pack",
+   "owner": "agent",
+   "turn": 16
+  }
+ ]
+}
